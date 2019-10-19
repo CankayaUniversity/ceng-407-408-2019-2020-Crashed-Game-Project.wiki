@@ -28,7 +28,7 @@ c1311017@student.cankaya.edu.tr
 c1211054@student.cankaya.edu.tr
 (heraklezy)
 
-**İlker Seis**<br>
+**İlker Seyis**<br>
 c1511050@student.cankaya.edu.tr
 (ilkerseyis61)
 
