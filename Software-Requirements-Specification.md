@@ -33,12 +33,12 @@
 [3.2.4 Adaptability](#adap)<br>
 [3.2.5 Safety Requirements](#safreq)<br>
 
-### [5.	Planning](#plan)
-[5.1 Team Structure](#team)<br>
-[5.2 Estimation](#est)<br>
-[5.3 Process Model](#promed)<br>
+### [4.	Planning](#plan)
+[4.1 Team Structure](#team)<br>
+[4.2 Estimation](#est)<br>
+[4.3 Process Model](#promed)<br>
 
-### [6. Conclusion](#conc)
+### [5. Conclusion](#conc)
 
 
 
@@ -73,9 +73,9 @@
 <h4 id="adab">3.2.4 Adaptability</h4>
 <h4 id="safreq">3.2.5 Safety Requirements</h4>
 
-<h2 id="plan">5. Planning<h2>
-<h3 id="team">5.1 Team Structure</h3>
-<h3 id="est">5.2 Estimation</h3>
-<h3 id="promed">5.3 Process Model</h3>
+<h2 id="plan">4. Planning</h2>
+<h3 id="team">4.1 Team Structure</h3>
+<h3 id="est">4.2 Estimation</h3>
+<h3 id="promed">4.3 Process Model</h3>
 
-<h2 id="conc">6. Conclusion</h2>
+<h2 id="conc">5. Conclusion</h2>
