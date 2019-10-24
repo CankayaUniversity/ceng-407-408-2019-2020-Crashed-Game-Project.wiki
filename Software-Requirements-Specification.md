@@ -158,17 +158,18 @@ The user should be careful with the phone screen. Phone screens and computer mon
 
 <h2 id="plan">4. Planning</h2>
 <h3 id="team">4.1 Team Structure</h3>
-The five members of the Crashed™ game team are Merthan Karadeniz, İlker Seyis, Süha Tanrıverdi, Ensar Elmas, and Yunus İzgen Ün.
+The five members of the Crashed™ game team are Merthan Karadeniz, İlker Seyis, Süha Tanrıverdi, Ensar Elmas, and Yunus İzgen Ün.<br>
 
-Task	Members
-3D Modelling	Team
-Game Logic	Süha Tanrıverdi, İlker Seyis
-Menu Design	Ensar Elmas, Süha Tanrıverdi
-Game Music	Süha Tanrıverdi, İlker Seyis
-Development of Artificial Intelligence	Süha Tanrıverdi, İlker Seyis
-Game Animations	Team
-Lighting	Ensar Elmas, Yunus Ün, Merthan Karadeniz
-Sound Effect	Yunus Ün, Merthan Karadeniz
+| Task | Members |
+| --- | --- |
+| 3D Modelling | Team |
+| Game Logic | Süha Tanrıverdi, İlker Seyis |
+| Menu Design |	Süha Tanrıverdi, Ensar Elmas |
+| Game Music | Süha Tanrıverdi, İlker Seyis |
+| Development of Artificial Intelligence | Süha Tanrıverdi, İlker Seyis |
+| Game Animations | Team |
+| Lighting | Ensar Elmas, Yunus Ün, Merthan Karadeniz |
+| Sound Effect | Yunus Ün, Merthan Karadeniz |
 
 <h3 id="est">4.2 Estimation</h3>
 
