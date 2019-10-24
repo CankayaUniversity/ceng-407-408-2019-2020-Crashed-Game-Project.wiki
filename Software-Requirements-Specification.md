@@ -44,33 +44,115 @@
 
 
 <h2 id="intro">1. Introduction</h2>
+
 <h3 id="pur">1.1 Purpose</h3>
+This document is a software requirement specification for the Crashed™ game project which is an android, ios, and pc application. Main purpose of this document is to give detailed information about the functionalities, constraints and software requirements of the project. The purpose of this document is describing the game project which is called Crashed™. The main purpose of the project is to develop a high-quality game with a car combat theme, which available on the mobile and pc platforms. There are two game modes in the Crashed™. The first one is the Singleplayer mode which allows players to play with NPCs (Artificial Intelligence). The second one is Multiplayer mode which many players can play together.
+
+
 <h3 id="sop">1.2 Scope of Project</h3>
-<h3 id="glos">1.3 Glossary</h3>
+Crashed™ is vehicular combat(also known as car combat) racing video game available on mobile and pc platforms. The scope of this project is to create a high-quality game that consists of singleplayer and multiplayer game modes, which are controlled by keyboard and joystick. Crashed™ includes many features where the objectives of gameplay include vehicles, armed with weapons such as machine guns, lasers, missiles, rocket launchers, and other improvised weapons, trying to crash cars controlled by the PC(Bots) or by opposing players. In the singleplayer mode of the game, the opponent players(bots) are controlled by Artificial Intelligence. There are many kinds of maps in this game in which every map has its own variety of difficulties, and game themes such as sunny, snowy and rainy, etc. Players are trying to beat opponents by using the in-game weapons while competing. There are also many ramps and obstacles in the several maps, each map has its own and specialized obstacles such as rolling snowballs and slippery ground might be in the snow-themed map. Since the number of rounds increases playing time and competition, the player with the ten points wins the game. In the multiplayer mode, players will connect to the same map and play at the same time in order to complete each other.
+
+
+
+<h3 id="glos">1.3 Glossary</h3><br>
+
+| Term | Definition |
+| --- | --- |
+| Player / User | The person who plays the game.|
+| Unity 3D | A cross-platform game engine developed by Unity Technologies.|
+| Car Combat |	Vehicular combat games (also known as just vehicular combat or car combat) are typically video or computer games where the primary objectives of gameplay include vehicles, armed with weapons.|
+| Singleplayer | A game mode in which only one player plays the game.|
+| Multiplayer |	A game mode in which many players play the game.|
+| NPC (Non-player Character) |	Cars in the game who cannot be controlled by the participant but by pc.|
+| Game Engine |	Software framework designed for the development of video games.|
+| FPS |	Frame per second.|
+| Use Case Diagram | A type of diagram in UML that represents the user’s interaction with the system.|
+
+
 <h3 id="ood">1.4 Overview of Document</h3>
+This document has seven main parts. The first part, “Introduction” generally explains main purpose, scope, and glossary of this project. The second part, “Overall Description” shows the system environment and functional requirements with use case diagrams. In the third part, “Specification of Requirements” has a more detailed explanation of requirements, non-functional requirements with use cases and interfaces. In the fourth part, “Behavioral Model and Description” provides the overall behavior of the system. Statechart diagram is given for describing events and states. In the fifth part, “Planning” includes team structure, project work plan and process model.
 
 <h2 id="od">2. Overall Description</h2>
 <h3 id="pp">2.1 Product Perspective</h3>
+Product Perspective
+Crashed is a game for both mobile and computer which will be made in Unity Game Engine. The game will have a single-player mode and multiplayer mode. When the user enters the game, the menu screen will be displayed. From the menu screen, the user can choose a single-player, multiplayer, options and exit. In single-player mode user chooses map and car respectively and presses the play button. The goal of the single-player mode is resisted until being the last survivor with the help of four different weapons. When three cars explode, the first exploding car gets -2 point, the second exploding car gets -1 point, the third exploding car gets +1 point and the surviving car gets +2 point. The game can be won if the player reaches 10 points. In options, user can turn on, turn off the music and sound volume. Also in options user can see the credits and tutorials button.
+
 <h3 id="mc">2.2 Memory Constraints</h3>
+Since Unity is a game engine, it will use a lot of data on its own. The devices should have at least 500 MB RAM and 1GB internal memory.
+
 <h3 id="o">2.3 Operations</h3>
+Users will see most operations. Users or gamers can look at the tutorial, play multiplayer or singleplayer mode, and see whoever is playing their scores.
+Tutorial: Players need time to learn how to play the game. This learning experience is often crucial to the overall experience of players. Nowadays players want to play right away. They don't want to read instructions. If the game is too hard to play in the first minute the players quit the game. In some games players are taught how to play in a safe place within the game. It is important to reward players in the learning process, even if the task is simple. Recently a lot of games are starting with the tutorial level. Tutorial is a good idea to teach players the game. Tutorials provide players with an interactive learning experience. Players find the tutorial boring and skip the game as a problem comes across. Because players want to start playing right away. To prevent this, tutorial can be designed to be integrated with the game. Instructions in the tutorial can be seen on the screen as text or can be reported by voice. 
+Game Modes: We know players love different styles of play. Even more than one game mode in the same game will increase the number of players in the game bulunmasıda. Based on this, we have created two different game modes, multiplayer and single player. 
+Share: If the players propose the game to their friends, the game will be dispersed. It's worth a lot more than publicity. Ultimately the game's advertisement would be made free of charge. Small prizes can be awarded to players to recommend the game to their friends. 
+Scoreboard: Competitive spirit allows to keep many players in the game. When you look at the Scoreboard a player who sees that he is behind other players is ambitious. On the other hand, a player who sees himself as the first to look at the scoreboard will enjoy the game.
+
 <h3 id="sar">2.4 Site Adaptation Requirements</h3>
+Site Adaptation Requirements
+There will be no site adaptation requirements because the game’s base is mobile and Windows platforms. Anyone with a smartphone and Windows can play on single-player mode and multiplayer whoever plays.
+
 <h3 id="uc">2.5 User Characteristics</h3>
+User Characterictics
+The user should be familiar with to IOS, Android and Windows platforms. Users should know to understand English.
+
 <h3 id="c">2.6 Constraints</h3>
+Constraints
+We are planning to launch our product to three platform Windows, iOS and Android platforms. We will support Android 6.0+ and at least iOS 9. Multiplayer mode works with the internet via a wireless or wired network.
+
 <h3 id="ad">2.7 Assumptions and Dependencies</h3>
+Assumptions and Dependencies
+Unity game engine will be our dependency because apart from the Windows, Android and iOS platforms that the system will run.
 	
 <h2 id="sper">3. Specification of Requirements</h2>
 <h3 id="eir">3.1   External Interface Requirements</h3>
 <h4 id="usir">3.1.1 User Interfaces</h4>
+The game has a graphical user interface that will be worked on Microsoft Windows iOS and Android operating systems. 
+
 <h4 id="hair">3.1.2 Hardware Interfaces</h4>
+The game requires a Microsoft Windows, iOS and Android-based phone for playing the game. The components listed in this project will be used.
+
+* NVIDIA Graphic Cards
+* AMD Graphic Cards 
+* AMD Processor
+* Intel Processor
+* Android Phones 
+* iOS Phones  
+
 <h4 id="soir">3.1.3 Software Interfaces</h4>
+Since this game is developed for Windows, iOS and Android are the most important required software’s for this game to work. Unity is used for creating the user interface and rendering in-game animations. Crashed will use the Unity game engine for handling object collisions and interactions.
+
 <h4 id="ci">3.1.4 Communications Interfaces</h4>
+For playing the game on Windows, Android or iOS needs a wireless or wired internet connection to ensure the communication between devices.
+
 <h4 id="pereq">3.1.5 Performance Requirements</h4>
+The frame rate of the game should be 30 per second at least. We do not expect ping because the game will be local. If the user playing on a computer he should have at least Nvidia or AMD graphic card and processor. If the user playing on a mobile device, mobile phones should computing either iOS or Android.
 
 <h3 id="ssa">3.2 Software System Attributes</h3>
 <h4 id="portab">3.2.1 Portability</h4>
+
+* The game will be designed in a manner to work on Microsoft Windows operating system, current system should be at least Windows 7, 8 or 10.  
+* The game will be developed in 64bit cpu architecture. 
+* The game is based on graphic design and does not require different hardware.
+* Most computers and phones can run games.
+
 <h4 id="perf">3.2.2 Performance</h4>
+
+* The game frame rate must be 30 frames per second. 
+* Objects, which are not seen by the participant, should not be rendered unless the participant sees the object. 
+* Animations of specific maps should not be played unless the participant sees the object. 	
+* The level of detail of objects should be changed according to the distance between the object and the participant.
+
 <h4 id="usab">3.2.3 Usability</h4>
+
+* The game should be designed “playable” in general. 
+* The game should have a modern and aesthetic design to compete with its opponents. 
+* The game should be easy to install, play and operate. 
+* When the game is started, paused or continued, appropriate audio and visual feedback should be given to the user. 
+* The user should be able to ready the game to play it in a minute.
+
 <h4 id="adab">3.2.4 Adaptability</h4>
+Since no data is acquired and saved from the run time, there is no adaptability requirement.
+
 <h4 id="safreq">3.2.5 Safety Requirements</h4>
 
 <h2 id="plan">4. Planning</h2>
