@@ -158,7 +158,27 @@ The user should be careful with the phone screen. Phone screens and computer mon
 
 <h2 id="plan">4. Planning</h2>
 <h3 id="team">4.1 Team Structure</h3>
+The five members of the Crashed™ game team are Merthan Karadeniz, İlker Seyis, Süha Tanrıverdi, Ensar Elmas, and Yunus İzgen Ün.
+
+Task	Members
+3D Modelling	Team
+Game Logic	Süha Tanrıverdi, İlker Seyis
+Menu Design	Ensar Elmas, Süha Tanrıverdi
+Game Music	Süha Tanrıverdi, İlker Seyis
+Development of Artificial Intelligence	Süha Tanrıverdi, İlker Seyis
+Game Animations	Team
+Lighting	Ensar Elmas, Yunus Ün, Merthan Karadeniz
+Sound Effect	Yunus Ün, Merthan Karadeniz
+
 <h3 id="est">4.2 Estimation</h3>
+
+![workplan](https://user-images.githubusercontent.com/36234545/67095101-ceabf680-f1bd-11e9-83b2-6f4ddad99a2e.png)
+
+You can access the project work plan from the following;
+[Project Work Plan](https://drive.google.com/open?id=1J1Ok8pTRQfLS02ai8dzVXRS7pe2XCSEc0jvTRhgxSDM)
+
 <h3 id="promed">4.3 Process Model</h3>
+We will use agile method for our Crashed™ Game Project. Agile method is a process that helps us to provide quick and unpredictable responses to the feedback we receive on our Project. Agile method is based on an iterative approach, each iteration involves plan, design, developing, test and release.
 
 <h2 id="conc">5. Conclusion</h2>
+This Software Requirement Specification document is prepared to explain software requirement analysis and details of the project named Crashed™. The detailed functional and nonfunctional requirements, system, user, software and hardware interfaces, data and behavioral model are explained in a detailed way. This document will provide a basis for the design and development of the system to be developed.
