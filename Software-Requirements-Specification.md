@@ -154,6 +154,7 @@ The frame rate of the game should be 30 per second at least. We do not expect pi
 Since no data is acquired and saved from the run time, there is no adaptability requirement.
 
 <h4 id="safreq">3.2.5 Safety Requirements</h4>
+The user should be careful with the phone screen. Phone screens and computer monitors close the user, it may cause eye damage if used long.
 
 <h2 id="plan">4. Planning</h2>
 <h3 id="team">4.1 Team Structure</h3>
