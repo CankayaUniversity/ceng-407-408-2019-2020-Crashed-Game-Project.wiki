@@ -224,4 +224,8 @@ You can access the project work plan from the following;
 We will work with agile method for our Crashed™ game project. Agile method is a process that helps us to provide quick and unpredictable responses to the feedback we receive on our Project. The agile method is the general name for the iterative software development method which anticipates continuous development and testing activities throughout the software life cycle. These iterative steps are plan, design, develop, test and release.
 
 <h2 id="conc">5. Conclusion</h2>
-This software requirement specification document is prepared to explain software requirement analysis and details of the project named Crashed™. The detailed functional and nonfunctional requirements, system, user, software and hardware interfaces are explained in a detailed way. This document will provide a basis for the design and development of the system to be developed.
+This software requirement specification document is prepared to explain software requirement analysis and details of the project named Crashed™. The detailed functional and nonfunctional requirements, system, user, software and hardware interfaces are explained in a detailed way. This document will provide a basis for the design and development of the system to be developed.<br><br><br>
+
+![gen](https://user-images.githubusercontent.com/36234545/67634304-16700380-f8cb-11e9-9dd1-dcffb684a561.png)
+
+**All Rights Reserved. Genesis Studios™ 2019**
