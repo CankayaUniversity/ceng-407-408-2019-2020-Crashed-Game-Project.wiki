@@ -36,6 +36,6 @@ c1511050@student.cankaya.edu.tr
 c1511035@student.cankaya.edu.tr
 (merthan6)
 
-![gen](https://user-images.githubusercontent.com/36234545/55261410-eea8b680-527b-11e9-9d53-05839ce856ce.png)
+![gen](https://user-images.githubusercontent.com/36234545/67634304-16700380-f8cb-11e9-9dd1-dcffb684a561.png)
 
 **All Rights Reserved. Genesis Studios™ 2019**
