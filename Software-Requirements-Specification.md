@@ -13,9 +13,10 @@
 [2.2 Memory Constraints](#mc)<br>
 [2.3 Operations](#o)<br>
 [2.4 Site Adaptation Requirements](#sar)<br>
-[2.5 User Characteristics](#uc)<br>
-[2.6 Constraints](#c)<br>
-[2.7 Assumptions and Dependencies](#ad)<br>
+[2.5 Product Functions](#pf)<br>
+[2.6 User Characteristics](#uc)<br>
+[2.7 Constraints](#c)<br>
+[2.8 Assumptions and Dependencies](#ad)<br>
 
 	
 ### [3.	Specification of Requirements](#sper)
@@ -39,9 +40,6 @@
 [4.3 Process Model](#promed)<br>
 
 ### [5. Conclusion](#conc)
-
-
-
 
 <h2 id="intro">1. Introduction</h2>
 
@@ -74,33 +72,77 @@ This document has seven main parts. The first part, “Introduction” generally
 
 <h2 id="od">2. Overall Description</h2>
 <h3 id="pp">2.1 Product Perspective</h3>
-Product Perspective
-Crashed is a game for both mobile and computer which will be made in Unity Game Engine. The game will have a single-player mode and multiplayer mode. When the user enters the game, the menu screen will be displayed. From the menu screen, the user can choose a single-player, multiplayer, options and exit. In single-player mode user chooses map and car respectively and presses the play button. The goal of the single-player mode is resisted until being the last survivor with the help of four different weapons. When three cars explode, the first exploding car gets -2 point, the second exploding car gets -1 point, the third exploding car gets +1 point and the surviving car gets +2 point. The game can be won if the player reaches 10 points. In options, user can turn on, turn off the music and sound volume. Also in options user can see the credits and tutorials button.
+Crashed is a game for both mobile and computer which will be made in Unity Game Engine. The game will have a single-player mode and multiplayer mode. When the user enters the game, the menu screen will be displayed. From the menu screen, the user can choose a single-player, multiplayer, options and exit. In single-player mode user chooses map and car respectively and presses the play button. The goal of the single-player mode is resisted until being the last survivor with the help of four different weapons. When three cars explode, the first exploding car gets -2 point, the second exploding car gets -1 point, the third exploding car gets +1 point and the surviving car gets +2 point. The game can be won if the player reaches 10 points. In options, user can turn on, turn off the music and sound volume. Also in options user can see the credits and tutorials button.<br>
+
+![a](https://user-images.githubusercontent.com/36234545/67633996-d8251500-f8c7-11e9-93bf-9d1123448ece.png)
+_(Menu Screen from the Game)_<br>
 
 <h3 id="mc">2.2 Memory Constraints</h3>
 Since Unity is a game engine, it will use a lot of data on its own. The devices should have at least 500 MB RAM and 1GB internal memory.
 
 <h3 id="o">2.3 Operations</h3>
-Users will see most operations. Users or gamers can look at the tutorial, play multiplayer or singleplayer mode, and see whoever is playing their scores.
-Tutorial: Players need time to learn how to play the game. This learning experience is often crucial to the overall experience of players. Nowadays players want to play right away. They don't want to read instructions. If the game is too hard to play in the first minute the players quit the game. In some games players are taught how to play in a safe place within the game. It is important to reward players in the learning process, even if the task is simple. Recently a lot of games are starting with the tutorial level. Tutorial is a good idea to teach players the game. Tutorials provide players with an interactive learning experience. Players find the tutorial boring and skip the game as a problem comes across. Because players want to start playing right away. To prevent this, tutorial can be designed to be integrated with the game. Instructions in the tutorial can be seen on the screen as text or can be reported by voice. 
-Game Modes: We know players love different styles of play. Even more than one game mode in the same game will increase the number of players in the game bulunmasıda. Based on this, we have created two different game modes, multiplayer and single player. 
-Share: If the players propose the game to their friends, the game will be dispersed. It's worth a lot more than publicity. Ultimately the game's advertisement would be made free of charge. Small prizes can be awarded to players to recommend the game to their friends. 
-Scoreboard: Competitive spirit allows to keep many players in the game. When you look at the Scoreboard a player who sees that he is behind other players is ambitious. On the other hand, a player who sees himself as the first to look at the scoreboard will enjoy the game.
+Users will see most operations. Users or gamers can look at the tutorial, play multiplayer or singleplayer mode, and see whoever is playing their scores.<br><br>
+
+**Tutorial:** Players need time to learn how to play the game. This learning experience is often crucial to the overall experience of players. Nowadays players want to play right away. They don't want to read instructions. If the game is too hard to play in the first minute the players quit the game. In some games, players are taught how to play in a safe place within the game. It is important to reward players in the learning process, even if the task is simple. Recently a lot of games are starting with the tutorial level. The tutorial is a good idea to teach players the game. Tutorials provide players with an interactive learning experience. Players find the tutorial boring and skip the game as a problem comes across. Because players want to start playing right away. To prevent this, the tutorial can be designed to be integrated with the game. Instructions in the tutorial can be seen on the screen as text or can be reported by voice. <br>
+
+**Game Modes:** We know players love different styles of play. Even more, than one game mode in the same game will increase the number of players in the game bulunmasıda. Based on this, we have created two different game modes, multiplayer and single player. <br>
+
+**Share:** If the players propose the game to their friends, the game will be dispersed. It's worth a lot more than publicity. Ultimately the game's advertisement would be made free of charge. Small prizes can be awarded to players to recommend the game to their friends.<br>
+ 
+**Scoreboard:** Competitive spirit allows to keep many players in the game. When you look at the Scoreboard a player who sees that he is behind other players is ambitious. On the other hand, a player who sees himself as the first to look at the scoreboard will enjoy the game.
 
 <h3 id="sar">2.4 Site Adaptation Requirements</h3>
-Site Adaptation Requirements
 There will be no site adaptation requirements because the game’s base is mobile and Windows platforms. Anyone with a smartphone and Windows can play on single-player mode and multiplayer whoever plays.
 
-<h3 id="uc">2.5 User Characteristics</h3>
-User Characterictics
-The user should be familiar with to IOS, Android and Windows platforms. Users should know to understand English.
+<h3 id="pf">2.5 Product Functions</h3>
+Product functions are the main use-cases of the Crashed™ game project. To have a detailed explanation of all these functions, we present use-case diagrams for each function in this part.
 
-<h3 id="c">2.6 Constraints</h3>
-Constraints
+![single](https://user-images.githubusercontent.com/36234545/67634113-fe978000-f8c8-11e9-9010-93aff30c52f3.png)<br>
+Play Single Player: Players can compete with NPC (non-player characters) without the need for another player.<br>
+
+![multi](https://user-images.githubusercontent.com/36234545/67634108-fd665300-f8c8-11e9-86d6-58a7f50e57af.png)<br>
+Play Multiplayer: Players with a competitive spirit can encounter real players.<br>
+
+![pause](https://user-images.githubusercontent.com/36234545/67634110-fdfee980-f8c8-11e9-9410-29d78a111b70.png)<br>
+Pause:  Players can stop the game if they are not in the Multiplayer mode.<br>
+
+![resume](https://user-images.githubusercontent.com/36234545/67634111-fdfee980-f8c8-11e9-8d7e-6000f56cbaa1.png)<br>
+Resume: Players can resume after stopping the game.<br>
+
+![selectcar](https://user-images.githubusercontent.com/36234545/67634112-fdfee980-f8c8-11e9-88ca-bb929d682b2c.png)<br>
+Select Car: They can choose from different cars.<br>
+
+![map](https://user-images.githubusercontent.com/36234545/67634107-fd665300-f8c8-11e9-8206-be7b0f95662d.png)<br>
+Select Map: Players can choose from different maps.<br>
+
+![color](https://user-images.githubusercontent.com/36234545/67634104-fccdbc80-f8c8-11e9-95f8-a57264dddb34.png)<br>
+Select Color: Players can select the car color.<br>
+
+![credits](https://user-images.githubusercontent.com/36234545/67634105-fccdbc80-f8c8-11e9-862d-a15d034f02ee.png)<br>
+Credits: Role fields in the construction of the game.<br>
+
+![music](https://user-images.githubusercontent.com/36234545/67634109-fd665300-f8c8-11e9-91c4-3a48deb125cd.png)<br>
+Music On/Off: Turn the music off and on.<br>
+
+![sound](https://user-images.githubusercontent.com/36234545/67634114-fe978000-f8c8-11e9-8ab7-b67ba1e10433.png)<br>
+Sound On/Off:  Mute and unmute the game.<br>
+
+![tutorial](https://user-images.githubusercontent.com/36234545/67634116-fe978000-f8c8-11e9-8b03-fcf55b5fb649.png)<br>
+Tutorial: Information about the gameplay.<br>
+
+![exit](https://user-images.githubusercontent.com/36234545/67634106-fccdbc80-f8c8-11e9-80a0-0114a79e140c.png)<br>
+Exit: Player can close the game.<br>
+
+![a](https://user-images.githubusercontent.com/36234545/67634191-b462ce80-f8c9-11e9-97d3-5aa265da9ae4.png)<br>
+**Use Case Diagram**<br>
+
+<h3 id="uc">2.6 User Characteristics</h3>
+The user should be familiar with IOS, Android and Windows platforms. Users should know to understand English.
+
+<h3 id="c">2.7 Constraints</h3>
 We are planning to launch our product to three platform Windows, iOS and Android platforms. We will support Android 6.0+ and at least iOS 9. Multiplayer mode works with the internet via a wireless or wired network.
 
-<h3 id="ad">2.7 Assumptions and Dependencies</h3>
-Assumptions and Dependencies
+<h3 id="ad">2.8 Assumptions and Dependencies</h3>
 Unity game engine will be our dependency because apart from the Windows, Android and iOS platforms that the system will run.
 	
 <h2 id="sper">3. Specification of Requirements</h2>
@@ -130,7 +172,7 @@ The frame rate of the game should be 30 per second at least. We do not expect pi
 <h3 id="ssa">3.2 Software System Attributes</h3>
 <h4 id="portab">3.2.1 Portability</h4>
 
-* The game will be designed in a manner to work on Microsoft Windows operating system, current system should be at least Windows 7, 8 or 10.  
+* The game will be designed in a manner to work on Microsoft Windows operating system, the current system should be at least Windows 7, 8 or 10.  
 * The game will be developed in 64bit cpu architecture. 
 * The game is based on graphic design and does not require different hardware.
 * Most computers and phones can run games.
