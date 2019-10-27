@@ -81,3 +81,6 @@ https://en.wikipedia.org/wiki/List_of_vehicular_combat_games<br><br>
 [8] Burn Rubber: The 10 Best Car Combat Games, Ranked<br>
 https://www.thegamer.com/best-car-combat-games-ever-ranked/
 
+![gen](https://user-images.githubusercontent.com/36234545/67634304-16700380-f8cb-11e9-9dd1-dcffb684a561.png)
+
+***All Rights Reserved. Genesis Studios™ 2019***
