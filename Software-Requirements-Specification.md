@@ -95,43 +95,43 @@ Users will see most operations. Users or gamers can look at the tutorial, play m
 There will be no site adaptation requirements because the game’s base is mobile and Windows platforms. Anyone with a smartphone and Windows can play on single-player mode and multiplayer whoever plays.
 
 <h3 id="pf">2.5 Product Functions</h3>
-Product functions are the main use-cases of the Crashed™ game project. To have a detailed explanation of all these functions, we present use-case diagrams for each function in this part.
+Product functions are the main use-cases of the Crashed™ game project. To have a detailed explanation of all these functions, we present use-case diagrams for each function in this part.<br><br>
 
 ![single](https://user-images.githubusercontent.com/36234545/67634113-fe978000-f8c8-11e9-9010-93aff30c52f3.png)<br>
-Play Single Player: Players can compete with NPC (non-player characters) without the need for another player.<br>
+**Play Single Player:** Players can compete with NPC (non-player characters) without the need for another player.<br>
 
 ![multi](https://user-images.githubusercontent.com/36234545/67634108-fd665300-f8c8-11e9-86d6-58a7f50e57af.png)<br>
-Play Multiplayer: Players with a competitive spirit can encounter real players.<br>
+**Play Multiplayer:** Players with a competitive spirit can encounter real players.<br>
 
 ![pause](https://user-images.githubusercontent.com/36234545/67634110-fdfee980-f8c8-11e9-9410-29d78a111b70.png)<br>
-Pause:  Players can stop the game if they are not in the Multiplayer mode.<br>
+**Pause:**  Players can stop the game if they are not in the Multiplayer mode.<br>
 
 ![resume](https://user-images.githubusercontent.com/36234545/67634111-fdfee980-f8c8-11e9-8d7e-6000f56cbaa1.png)<br>
-Resume: Players can resume after stopping the game.<br>
+**Resume:** Players can resume after stopping the game.<br>
 
 ![selectcar](https://user-images.githubusercontent.com/36234545/67634112-fdfee980-f8c8-11e9-88ca-bb929d682b2c.png)<br>
-Select Car: They can choose from different cars.<br>
+**Select Car:** They can choose from different cars.<br>
 
 ![map](https://user-images.githubusercontent.com/36234545/67634107-fd665300-f8c8-11e9-8206-be7b0f95662d.png)<br>
-Select Map: Players can choose from different maps.<br>
+**Select Map:** Players can choose from different maps.<br>
 
 ![color](https://user-images.githubusercontent.com/36234545/67634104-fccdbc80-f8c8-11e9-95f8-a57264dddb34.png)<br>
-Select Color: Players can select the car color.<br>
+**Select Color:** Players can select the car color.<br>
 
 ![credits](https://user-images.githubusercontent.com/36234545/67634105-fccdbc80-f8c8-11e9-862d-a15d034f02ee.png)<br>
-Credits: Role fields in the construction of the game.<br>
+**Credits:** Role fields in the construction of the game.<br>
 
 ![music](https://user-images.githubusercontent.com/36234545/67634109-fd665300-f8c8-11e9-91c4-3a48deb125cd.png)<br>
-Music On/Off: Turn the music off and on.<br>
+**Music On/Off:** Turn the music off and on.<br>
 
 ![sound](https://user-images.githubusercontent.com/36234545/67634114-fe978000-f8c8-11e9-8ab7-b67ba1e10433.png)<br>
-Sound On/Off:  Mute and unmute the game.<br>
+**Sound On/Off:**  Mute and unmute the game.<br>
 
 ![tutorial](https://user-images.githubusercontent.com/36234545/67634116-fe978000-f8c8-11e9-8b03-fcf55b5fb649.png)<br>
-Tutorial: Information about the gameplay.<br>
+**Tutorial:** Information about the gameplay.<br>
 
 ![exit](https://user-images.githubusercontent.com/36234545/67634106-fccdbc80-f8c8-11e9-80a0-0114a79e140c.png)<br>
-Exit: Player can close the game.<br>
+**Exit:** Player can close the game.<br>
 
 ![a](https://user-images.githubusercontent.com/36234545/67634191-b462ce80-f8c9-11e9-97d3-5aa265da9ae4.png)<br>
 **Use Case Diagram**<br>
@@ -221,7 +221,7 @@ You can access the project work plan from the following;
 [Project Work Plan](https://drive.google.com/open?id=1J1Ok8pTRQfLS02ai8dzVXRS7pe2XCSEc0jvTRhgxSDM)
 
 <h3 id="promed">4.3 Process Model</h3>
-We will use agile method for our Crashed™ Game Project. Agile method is a process that helps us to provide quick and unpredictable responses to the feedback we receive on our Project. Agile method is based on an iterative approach, each iteration involves plan, design, developing, test and release.
+We will work with agile method for our Crashed™ game project. Agile method is a process that helps us to provide quick and unpredictable responses to the feedback we receive on our Project. The agile method is the general name for the iterative software development method which anticipates continuous development and testing activities throughout the software life cycle. These iterative steps are plan, design, develop, test and release.
 
 <h2 id="conc">5. Conclusion</h2>
-This Software Requirement Specification document is prepared to explain software requirement analysis and details of the project named Crashed™. The detailed functional and nonfunctional requirements, system, user, software and hardware interfaces, data and behavioral model are explained in a detailed way. This document will provide a basis for the design and development of the system to be developed.
+This software requirement specification document is prepared to explain software requirement analysis and details of the project named Crashed™. The detailed functional and nonfunctional requirements, system, user, software and hardware interfaces are explained in a detailed way. This document will provide a basis for the design and development of the system to be developed.
