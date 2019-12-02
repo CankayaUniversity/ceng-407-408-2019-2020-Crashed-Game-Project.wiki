@@ -22,10 +22,10 @@
 [3.1 Introduction](#int)<br>
 [3.2 Non Playable Characters](#npc)<br>
 [3.3 NPC Interaction with Players](#nip)<br>
-[3.4 Path Finding](#pf)<br>
+[3.4 Path Finding](#pff)<br>
 [3.5 Special NPC Actions (Random Behaviors)](#sna)<br>
 [3.6 NPC AI State Diagram](#nasd)<br>
-[3.7 Power Ups ](#c)<pu><br>
+[3.7 Power Ups ](#pu)<br>
 
 ### [4.	Specification of Requirements](#sper)
 #### [4.1   External Interface Requirements](#eir)
@@ -172,7 +172,7 @@ The non-playable characters (NPCs) can interact with players by detecting them. 
 
 ![2](https://user-images.githubusercontent.com/56311970/69994616-49a75180-155f-11ea-9aa7-ab92017a2d39.png)<br>
 
-<h3 id="pf">3.4 Path Finding</h3><br>
+<h3 id="pff">3.4 Path Finding</h3><br>
 One of the biggest challenges in realistic Artificial Intelligence design in computer games is the agent movement. Pathfinding strategies are often used as the core of any AI motion system. The two main components for basic real-time route finding are moving towards a specific destination and avoiding dynamic and static obstacles that may affect the path to that destination. Our main focus is on how machine learning techniques such as Artificial Neural Networks and Genetic Algorithms can be used to improve the ability of an AI agent to handle the path-finding process in real time by providing an awareness of the virtual world through sensors. Therefore, agents should be able to react in real time to any dynamic changes that may occur in the game. Overall, the non-player characters (NPCs) must follow an appropriate paths in the map to compete with the players. To do that, we use certain path following algorithms and Neural Network model. We also convert our roads to exact points and lines for processing in the Neural Network model.<br><br>
 
 ![3](https://user-images.githubusercontent.com/56311970/69994862-e4079500-155f-11ea-9a91-dfb2a3e81c8f.png)<br>
