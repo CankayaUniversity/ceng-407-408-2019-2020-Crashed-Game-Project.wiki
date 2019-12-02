@@ -154,19 +154,43 @@ We are planning to launch our product to three platform Windows, iOS and Android
 Unity game engine will be our dependency because apart from the Windows, Android and iOS platforms that the system will run.
 
 <h2 id="ai">3. ARTIFICIAL INTELLIGENCE</h2>
-<h3 id="int">3.1 Introduction</h3>
+<h3 id="int">3.1 Introduction</h3><br>
 In this section, we describe how our artificial intelligence (NPCs) works and interaction with players by using items in the environment.
 We have started to hear the concept of artificial intelligence frequently. This concept, which we encounter in every aspect of our lives, is really open to development. What is important for us now is the artificial intelligence used in games. In order to make a new generation car game, we need graphics, steering behavior and the like. But to take this game to the next level we need to put other things on it. At this point, artificial intelligence helps us. 
 Now, let's look at how the concept of artificial intelligence appears in games, even in racing games. Neural Networks; are capable of learning and improving their performance with their previous experience. The artificial networks used in games are quite simple in comparison to the human brain. For many applications, artificial neural networks are composed of only a handful, a dozen or so, neurons. This is far simpler than our brains. Some specific application use networks composed of perhaps thousands of neurons, yet even these are simple in comparison to our brain as they contain about 10¹¹ neurons. The network itself is a function giving a unique set of output for the given input. Uses of Neural Networks in Games; neural networks offer some key advantages over more traditional AI techniques. First, using a neural network enables game developers to simplify the coding of complex state machines or rule-based systems by relegating key decision-making processes to one or more trained neural networks. Second, neural networks offer the potential for the game’s AI to adapt as the game is played. This is a rather compelling possibility and is a very popular subject in the game AI community. In spite of these advantages, neural networks have not gained widespread use in video games. Game developers have used neural networks in some popular games; but by and large, their use in games is limited. This probably is due to several factors, which are described. The quality of your data and how you use the data will determine if a neural network is useful for your game. You could generate a data set by having the computer randomly do things and record the results. For example, when entering a specific corner, the car will have a position, velocity, etc. You could have the training program randomly try different drive lines and throttle positions, and then record all of that data (including outcomes). Then you could train the neural net based on that data. Once trained, the neural net could quickly determine how to handle the specific corner based on position and velocity When using neural networks, remember to double-check the outcomes. 
 
-A neural network might decide to do something that looks very stupid to the player but delivers the best lap time outcome on the track. For example, maybe the computer would slide the car sideways in a specific spot, hit a mailbox, flip the car, and then land in a spot that shaves a tenth of a second off the lap time. If all of the A1 cars choose to do that every lap, players would think the A1 was completely broken. At the end of the day, always remember the goal is to have the A1 driving the cars to seem like real people to the player. The goal is not simply to reduce lap times. In a nutshell, an integrated racing game with artificial intelligence, it can be seen that it aims to take the sector to a whole new level from being a classic game.
+A neural network might decide to do something that looks very stupid to the player but delivers the best lap time outcome on the track. For example, maybe the computer would slide the car sideways in a specific spot, hit a mailbox, flip the car, and then land in a spot that shaves a tenth of a second off the lap time. If all of the A1 cars choose to do that every lap, players would think the A1 was completely broken. At the end of the day, always remember the goal is to have the A1 driving the cars to seem like real people to the player. The goal is not simply to reduce lap times. In a nutshell, an integrated racing game with artificial intelligence, it can be seen that it aims to take the sector to a whole new level from being a classic game.<br><br>
 
+![1](https://user-images.githubusercontent.com/56311970/69993644-4c08ac00-155d-11ea-9ef8-bd5be563feec.png)<br>
+_Neural Networks Schema_<br><br>
 
+<h3 id="npc">3.2 Non Playable Characters</h3>
+The non-playable characters (NPCs) or bots are the opponent cars controlled by AI (Computer) in the single player mode.<br><br>
 
+<h3 id="nip">3.3 NPC Interaction with Players</h3><br>
+The non-playable characters (NPCs) can interact with players by detecting them. We use the following method NPCs to detect players. If the player is in the detection range of the NPC then AI can detect the players. Otherwise, NPC cannot detect them.<br><br>
 
-	
+![2](https://user-images.githubusercontent.com/56311970/69994616-49a75180-155f-11ea-9aa7-ab92017a2d39.png)<br>
 
+<h3 id="pf">3.4 Path Finding</h3><br>
+One of the biggest challenges in realistic Artificial Intelligence design in computer games is the agent movement. Pathfinding strategies are often used as the core of any AI motion system. The two main components for basic real-time route finding are moving towards a specific destination and avoiding dynamic and static obstacles that may affect the path to that destination. Our main focus is on how machine learning techniques such as Artificial Neural Networks and Genetic Algorithms can be used to improve the ability of an AI agent to handle the path-finding process in real time by providing an awareness of the virtual world through sensors. Therefore, agents should be able to react in real time to any dynamic changes that may occur in the game. Overall, the non-player characters (NPCs) must follow an appropriate paths in the map to compete with the players. To do that, we use certain path following algorithms and Neural Network model. We also convert our roads to exact points and lines for processing in the Neural Network model.<br><br>
 
+![3](https://user-images.githubusercontent.com/56311970/69994862-e4079500-155f-11ea-9a91-dfb2a3e81c8f.png)<br>
+
+<h3 id="sna">3.5 Special NPC Actions (Random Behaviors)</h3><br>
+One of the hardest parts of Artificial Intelligence in car combat computer games is the NPC movements. In order to make people feel realistic, AI must act like a real player. We designed certain actions such as NPCs can randomly choose the weapons and use them randomly.<br>
+
+![4](https://user-images.githubusercontent.com/56311970/69994922-12857000-1560-11ea-951b-53fcbdd083ec.png)<br>
+
+<h3 id="nasd">3.6 NPC AI State Diagram</h3><br>
+We designed our NPCs in a way that they always follow a state diagram as show below. As you can see there are four states in game for NPCs.<br>
+
+![5](https://user-images.githubusercontent.com/56311970/69995009-482a5900-1560-11ea-9ae6-4940ba293665.png)<br>
+
+<h3 id="pu">3.7 Power Ups</h3><br>
+Following figure shows and explains the power-ups that can be used while racing for damaging your opponents.<br>
+
+![6](https://user-images.githubusercontent.com/56311970/69995126-92abd580-1560-11ea-9101-d5b2097c8a9c.png)<br>
 
 <h2 id="sper">4. Specification of Requirements</h2>
 <h3 id="eir">4.1 External Interface Requirements</h3>
