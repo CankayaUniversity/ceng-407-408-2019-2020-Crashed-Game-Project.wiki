@@ -18,28 +18,36 @@
 [2.7 Constraints](#c)<br>
 [2.8 Assumptions and Dependencies](#ad)<br>
 
-	
-### [3.	Specification of Requirements](#sper)
-#### [3.1   External Interface Requirements](#eir)
-[3.1.1 User Interfaces](#usir)<br>
-[3.1.2 Hardware Interfaces](#hair)<br>
-[3.1.3 Software Interfaces](#soir)<br>
-[3.1.4 Communications Interfaces](#ci)<br>
-[3.1.5 Performance Requirements](#pereq)<br>
+### [3.	ARTIFICIAL INTELLIGENCE](#ai)
+[3.1 Introduction](#int)<br>
+[3.2 Non Playable Characters](#npc)<br>
+[3.3 NPC Interaction with Players](#nip)<br>
+[3.4 Path Finding](#pf)<br>
+[3.5 Special NPC Actions (Random Behaviors)](#sna)<br>
+[3.6 NPC AI State Diagram](#nasd)<br>
+[3.7 Power Ups ](#c)<pu><br>
 
-#### [3.2 Software System Attributes](#ssa)
-[3.2.1 Portability](#portab)<br>
-[3.2.2 Performance](#perf)<br>
-[3.2.3 Usability](#usab)<br>
-[3.2.4 Adaptability](#adap)<br>
-[3.2.5 Safety Requirements](#safreq)<br>
+### [4.	Specification of Requirements](#sper)
+#### [4.1   External Interface Requirements](#eir)
+[4.1.1 User Interfaces](#usir)<br>
+[4.1.2 Hardware Interfaces](#hair)<br>
+[4.1.3 Software Interfaces](#soir)<br>
+[4.1.4 Communications Interfaces](#ci)<br>
+[4.1.5 Performance Requirements](#pereq)<br>
 
-### [4.	Planning](#plan)
-[4.1 Team Structure](#team)<br>
-[4.2 Estimation](#est)<br>
-[4.3 Process Model](#promed)<br>
+#### [4.2 Software System Attributes](#ssa)
+[4.2.1 Portability](#portab)<br>
+[4.2.2 Performance](#perf)<br>
+[4.2.3 Usability](#usab)<br>
+[4.2.4 Adaptability](#adap)<br>
+[4.2.5 Safety Requirements](#safreq)<br>
 
-### [5. Conclusion](#conc)
+### [5.	Planning](#plan)
+[5.1 Team Structure](#team)<br>
+[5.2 Estimation](#est)<br>
+[5.3 Process Model](#promed)<br>
+
+### [6. Conclusion](#conc)
 
 <h2 id="intro">1. Introduction</h2>
 
@@ -144,13 +152,28 @@ We are planning to launch our product to three platform Windows, iOS and Android
 
 <h3 id="ad">2.8 Assumptions and Dependencies</h3>
 Unity game engine will be our dependency because apart from the Windows, Android and iOS platforms that the system will run.
+
+<h2 id="ai">3. ARTIFICIAL INTELLIGENCE</h2>
+<h3 id="int">3.1 Introduction</h3>
+In this section, we describe how our artificial intelligence (NPCs) works and interaction with players by using items in the environment.
+We have started to hear the concept of artificial intelligence frequently. This concept, which we encounter in every aspect of our lives, is really open to development. What is important for us now is the artificial intelligence used in games. In order to make a new generation car game, we need graphics, steering behavior and the like. But to take this game to the next level we need to put other things on it. At this point, artificial intelligence helps us. 
+Now, let's look at how the concept of artificial intelligence appears in games, even in racing games. Neural Networks; are capable of learning and improving their performance with their previous experience. The artificial networks used in games are quite simple in comparison to the human brain. For many applications, artificial neural networks are composed of only a handful, a dozen or so, neurons. This is far simpler than our brains. Some specific application use networks composed of perhaps thousands of neurons, yet even these are simple in comparison to our brain as they contain about 10¹¹ neurons. The network itself is a function giving a unique set of output for the given input. Uses of Neural Networks in Games; neural networks offer some key advantages over more traditional AI techniques. First, using a neural network enables game developers to simplify the coding of complex state machines or rule-based systems by relegating key decision-making processes to one or more trained neural networks. Second, neural networks offer the potential for the game’s AI to adapt as the game is played. This is a rather compelling possibility and is a very popular subject in the game AI community. In spite of these advantages, neural networks have not gained widespread use in video games. Game developers have used neural networks in some popular games; but by and large, their use in games is limited. This probably is due to several factors, which are described. The quality of your data and how you use the data will determine if a neural network is useful for your game. You could generate a data set by having the computer randomly do things and record the results. For example, when entering a specific corner, the car will have a position, velocity, etc. You could have the training program randomly try different drive lines and throttle positions, and then record all of that data (including outcomes). Then you could train the neural net based on that data. Once trained, the neural net could quickly determine how to handle the specific corner based on position and velocity When using neural networks, remember to double-check the outcomes. 
+
+A neural network might decide to do something that looks very stupid to the player but delivers the best lap time outcome on the track. For example, maybe the computer would slide the car sideways in a specific spot, hit a mailbox, flip the car, and then land in a spot that shaves a tenth of a second off the lap time. If all of the A1 cars choose to do that every lap, players would think the A1 was completely broken. At the end of the day, always remember the goal is to have the A1 driving the cars to seem like real people to the player. The goal is not simply to reduce lap times. In a nutshell, an integrated racing game with artificial intelligence, it can be seen that it aims to take the sector to a whole new level from being a classic game.
+
+
+
+
 	
-<h2 id="sper">3. Specification of Requirements</h2>
-<h3 id="eir">3.1   External Interface Requirements</h3>
-<h4 id="usir">3.1.1 User Interfaces</h4>
+
+
+
+<h2 id="sper">4. Specification of Requirements</h2>
+<h3 id="eir">4.1 External Interface Requirements</h3>
+<h4 id="usir">4.1.1 User Interfaces</h4>
 The game has a graphical user interface that will be worked on Microsoft Windows iOS and Android operating systems. 
 
-<h4 id="hair">3.1.2 Hardware Interfaces</h4>
+<h4 id="hair">4.1.2 Hardware Interfaces</h4>
 The game requires a Microsoft Windows, iOS and Android-based phone for playing the game. The components listed in this project will be used.
 
 * NVIDIA Graphic Cards
@@ -160,16 +183,16 @@ The game requires a Microsoft Windows, iOS and Android-based phone for playing t
 * Android Phones 
 * iOS Phones  
 
-<h4 id="soir">3.1.3 Software Interfaces</h4>
+<h4 id="soir">4.1.3 Software Interfaces</h4>
 Since this game is developed for Windows, iOS and Android are the most important required software’s for this game to work. Unity is used for creating the user interface and rendering in-game animations. Crashed will use the Unity game engine for handling object collisions and interactions.
 
-<h4 id="ci">3.1.4 Communications Interfaces</h4>
+<h4 id="ci">4.1.4 Communications Interfaces</h4>
 For playing the game on Windows, Android or iOS needs a wireless or wired internet connection to ensure the communication between devices.
 
-<h4 id="pereq">3.1.5 Performance Requirements</h4>
+<h4 id="pereq">4.1.5 Performance Requirements</h4>
 The frame rate of the game should be 30 per second at least. We do not expect ping because the game will be local. If the user playing on a computer he should have at least Nvidia or AMD graphic card and processor. If the user playing on a mobile device, mobile phones should computing either iOS or Android.
 
-<h3 id="ssa">3.2 Software System Attributes</h3>
+<h3 id="ssa">4.2 Software System Attributes</h3>
 <h4 id="portab">3.2.1 Portability</h4>
 
 * The game will be designed in a manner to work on Microsoft Windows operating system, the current system should be at least Windows 7, 8 or 10.  
@@ -177,14 +200,14 @@ The frame rate of the game should be 30 per second at least. We do not expect pi
 * The game is based on graphic design and does not require different hardware.
 * Most computers and phones can run games.
 
-<h4 id="perf">3.2.2 Performance</h4>
+<h4 id="perf">4.2.2 Performance</h4>
 
 * The game frame rate must be 30 frames per second. 
 * Objects, which are not seen by the participant, should not be rendered unless the participant sees the object. 
 * Animations of specific maps should not be played unless the participant sees the object. 	
 * The level of detail of objects should be changed according to the distance between the object and the participant.
 
-<h4 id="usab">3.2.3 Usability</h4>
+<h4 id="usab">4.2.3 Usability</h4>
 
 * The game should be designed “playable” in general. 
 * The game should have a modern and aesthetic design to compete with its opponents. 
@@ -192,14 +215,14 @@ The frame rate of the game should be 30 per second at least. We do not expect pi
 * When the game is started, paused or continued, appropriate audio and visual feedback should be given to the user. 
 * The user should be able to ready the game to play it in a minute.
 
-<h4 id="adab">3.2.4 Adaptability</h4>
+<h4 id="adab">4.2.4 Adaptability</h4>
 Since no data is acquired and saved from the run time, there is no adaptability requirement.
 
-<h4 id="safreq">3.2.5 Safety Requirements</h4>
+<h4 id="safreq">4.2.5 Safety Requirements</h4>
 The user should be careful with the phone screen. Phone screens and computer monitors close the user, it may cause eye damage if used long.
 
-<h2 id="plan">4. Planning</h2>
-<h3 id="team">4.1 Team Structure</h3>
+<h2 id="plan">5. Planning</h2>
+<h3 id="team">5.1 Team Structure</h3>
 The five members of the Crashed™ game team are Merthan Karadeniz, İlker Seyis, Süha Tanrıverdi, Ensar Elmas, and Yunus İzgen Ün.<br>
 
 | Task | Members |
@@ -213,17 +236,17 @@ The five members of the Crashed™ game team are Merthan Karadeniz, İlker Seyis
 | Lighting | Ensar Elmas, Yunus Ün, Merthan Karadeniz |
 | Sound Effect | Yunus Ün, Merthan Karadeniz |
 
-<h3 id="est">4.2 Estimation</h3>
+<h3 id="est">5.2 Estimation</h3>
 
 ![workplan](https://user-images.githubusercontent.com/36234545/67095101-ceabf680-f1bd-11e9-83b2-6f4ddad99a2e.png)
 
 You can access the project work plan from the following;
 [Project Work Plan](https://drive.google.com/open?id=1J1Ok8pTRQfLS02ai8dzVXRS7pe2XCSEc0jvTRhgxSDM)
 
-<h3 id="promed">4.3 Process Model</h3>
+<h3 id="promed">5.3 Process Model</h3>
 We will work with agile method for our Crashed™ game project. Agile method is a process that helps us to provide quick and unpredictable responses to the feedback we receive on our Project. The agile method is the general name for the iterative software development method which anticipates continuous development and testing activities throughout the software life cycle. These iterative steps are plan, design, develop, test and release.
 
-<h2 id="conc">5. Conclusion</h2>
+<h2 id="conc">6. Conclusion</h2>
 This software requirement specification document is prepared to explain software requirement analysis and details of the project named Crashed™. The detailed functional and nonfunctional requirements, system, user, software and hardware interfaces are explained in a detailed way. This document will provide a basis for the design and development of the system to be developed.<br><br><br>
 
 ![gen](https://user-images.githubusercontent.com/36234545/67634304-16700380-f8cb-11e9-9dd1-dcffb684a561.png)
