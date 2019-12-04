@@ -18,7 +18,7 @@
 [2.7 Constraints](#c)<br>
 [2.8 Assumptions and Dependencies](#ad)<br>
 
-### [3.	ARTIFICIAL INTELLIGENCE](#ai)
+### [3.	Artificial Intelligence](#ai)
 [3.1 Introduction](#int)<br>
 [3.2 Non Playable Characters](#npc)<br>
 [3.3 NPC Interaction with Players](#nip)<br>
