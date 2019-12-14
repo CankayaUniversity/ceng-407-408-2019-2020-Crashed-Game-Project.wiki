@@ -153,7 +153,7 @@ We are planning to launch our product to three platform Windows, iOS and Android
 <h3 id="ad">2.8 Assumptions and Dependencies</h3>
 Unity game engine will be our dependency because apart from the Windows, Android and iOS platforms that the system will run.
 
-<h2 id="ai">3. ARTIFICIAL INTELLIGENCE</h2>
+<h2 id="ai">3. Artificial Intelligence</h2>
 <h3 id="int">3.1 Introduction</h3><br>
 In this section, we describe how our artificial intelligence (NPCs) works and interaction with players by using items in the environment.
 We have started to hear the concept of artificial intelligence frequently. This concept, which we encounter in every aspect of our lives, is really open to development. What is important for us now is the artificial intelligence used in games. In order to make a new generation car game, we need graphics, steering behavior and the like. But to take this game to the next level we need to put other things on it. At this point, artificial intelligence helps us. 
