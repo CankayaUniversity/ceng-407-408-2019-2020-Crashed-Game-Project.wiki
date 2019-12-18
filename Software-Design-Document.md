@@ -137,7 +137,7 @@ Components of CRASHED car combat game by Genesis Studios™ are shown in Figure.
 The GUI module consists of the general design of the system. It manages and guides the user interactions with the system. There is one submodule of it, and this is the Main Menu. Main Menu has four submodules. These are Play Multiplayer, Play Single-player, Options and Quit. Play Multiplayer and Single Player mode has Selections module. That has some submodules. These are Select Map, Select Car and Select Car Color. In a nutshell Main Menu that guides the user in the system. <br>
 
 <h4 id="ds">3.1.2 DATA SOURCE</h4>
-The data source module consists of the data that the system retrieves from servers to use in the system. This has Car Combat Game Data.
+The data source module consists of the data that the system retrieves from servers to use in the system. This has Car Combat Game Data.<br>
 
 <h4 id="usr">3.1.3 USER</h4>
 The user module is listed on what the user can do. Users can get some information about the game and the system.
