@@ -29,8 +29,7 @@
 ### [4.	ENVIRONMENT](#env)
 [4.1  MODELLING ENVIRONMENT](#me)
 
-### REFERENCES	
-
+### [REFERENCES](#ref)
 
 <h2 id="intro">1. INTRODUCTION</h2>
 The Software Design Document includes information about how the software should be built. Details of the system include some graphical notations like: class diagrams, use case models etc. The aim of this document is to guide a design that could be easily understood by any relevant user reading this report.<br>
@@ -178,7 +177,7 @@ _**Figure 7::** Landscape of Mountains<br><br>_
 
 
 
-<h2 id="ref">**REFERENCES**</h2>
+<h2 id="ref">REFERENCES</h2>
 
 [1] Unity3D Machine Learning<br><br>
 https://unity3d.com/machine-learning<br><br>
