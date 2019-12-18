@@ -1,6 +1,6 @@
 # Software Design Document 
 
-## [CONTENTS] (#ref)
+## CONTENTS
 
 ### [1. INTRODUCTION](#intro)
 [1.1 SCOPE](#sc)<br>
@@ -12,7 +12,7 @@
 
 ### [2.	DESIGN OVERVIEW](#od)
 [2.1 SYSTEM DESIGN APPROACH](#sda)
-[2.2 USED TECHNOLOGIES](#ut)<br>
+[2.2 USED TECHNOLOGIES](#ut)
 #### [2.3 ARCHITECTURE DESIGN OF SIMULATION](#ads)
 [2.3.1 CLASS DIAGRAM](#cd)<br>
 [2.3.2 ACTIVITY DIAGRAM](#ad)<br>
