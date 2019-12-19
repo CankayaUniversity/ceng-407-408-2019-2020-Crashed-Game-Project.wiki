@@ -173,9 +173,9 @@ _**Figure 3: Low Poly Tree - 2**_<br><br>
 
 ![image009](https://user-images.githubusercontent.com/56311970/71211153-91e4a480-22bf-11ea-8a7f-96278b46052c.png)
 
-_**Figure 4: Low Poly Rocks**_<br><br>_
+_**Figure 4: Low Poly Rocks**_<br><br>
 
-![image010](https://user-images.githubusercontent.com/56311970/71211158-927d3b00-22bf-11ea-8620-711d3423e873.png)<br><br>_
+![image010](https://user-images.githubusercontent.com/56311970/71211158-927d3b00-22bf-11ea-8620-711d3423e873.png)<br><br>
 
 _**Figure 5: Mustang Car Model**_<br><br>
 
