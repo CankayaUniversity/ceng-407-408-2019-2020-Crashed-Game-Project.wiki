@@ -96,7 +96,7 @@ _**Figure 1**_ displays information about connections within the game.  Menu cla
 _**Figure 2: Activity Diagram of Crashed Game**_ <br><br>
 _**Figure 2**_ shows how the scenario generation works as an activity diagram. The user enters the game, she/he sees the car selection screen. If the user tries to proceed without selecting a car, another car selection screen pops-up. After selecting the car, the user has to select a map. If the map is playable, the system shall start the game.<br>
 
-h4 id="pm">2.3.3 Play Menu</h4>
+<h4 id="pm">2.3.3 Play Menu</h4>
 
 **Summary:** This system is used by the player. The player can select his/her car, determine the car color, and choose the map. <br>
 
