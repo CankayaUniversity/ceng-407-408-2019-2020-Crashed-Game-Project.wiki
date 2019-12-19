@@ -90,7 +90,10 @@ _**Figure 1**_ displays information about connections within the game.  Menu cla
 
 
 <h4 id="ad">2.3.2 Activity Diagram</h4>
-_**Figure 2** Activity Diagram of Crashed Game<br>_
+
+![image004](https://user-images.githubusercontent.com/56311970/71210802-ca37b300-22be-11ea-85b6-2062db699d80.jpg)<br><br>
+
+_**Figure 2 Activity Diagram of Crashed Game**_ <br>
 _**Figure 2**_ shows how the scenario generation works as an activity diagram. The user enters the game, she/he sees the car selection screen. If the user tries to proceed without selecting a car, another car selection screen pops-up. After selecting the car, the user has to select a map. If the map is playable, the system shall start the game.<br>
 
 h4 id="pm">2.3.3 Play Menu</h4>
