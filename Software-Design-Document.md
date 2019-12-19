@@ -161,26 +161,26 @@ The user module is listed on what the user can do. Users can get some informatio
 
 ![image006](https://user-images.githubusercontent.com/56311970/71211107-7d081100-22bf-11ea-8f56-9a6eabe12db4.png)<br><br>
 
-_**Figure 1:** Low Poly Tree - 1 <br><br>_
+_**Figure 1: Low Poly Tree - 1**_<br><br>
 
 ![image007](https://user-images.githubusercontent.com/56311970/71211144-8db88700-22bf-11ea-97ec-1a6e091eee92.png)<br><br>
 
-_**Figure 2:** Low Poly Home<br><br>_
+_**Figure 2: Low Poly Home**_<br><br>
 
 ![image008](https://user-images.githubusercontent.com/56311970/71211150-90b37780-22bf-11ea-85cc-1863c47fe77d.png)<br><br>
 
-_**Figure 3:** Low Poly Tree - 2<br><br>_
+_**Figure 3: Low Poly Tree - 2**_<br><br>
 
 ![image009](https://user-images.githubusercontent.com/56311970/71211153-91e4a480-22bf-11ea-8a7f-96278b46052c.png)
 
-_**Figure 4:** Low Poly Rocks<br><br>_
+_**Figure 4: Low Poly Rocks**_<br><br>_
 
 ![image010](https://user-images.githubusercontent.com/56311970/71211158-927d3b00-22bf-11ea-8620-711d3423e873.png)<br><br>_
 
-_**Figure 5:** Mustang Car Model<br><br>_
+_**Figure 5: Mustang Car Model**_<br><br>
 
-        Low poly is a kind of polygon organization with a relatively small number of polygons in 3D computer graphics. [8] We can see many low poly design approaches in real-time applications such as games. The term low poly is used in both a technical and descriptive sense; the number of polygons in a network is an important factor to optimize performance but can give an unwanted appearance of the resulting graph.<br> 
-        For us, what makes the low poly look good is about embracing the simplicity of things. What makes modern low-poly art look so appealing is that low loyalty, combined with high loyalty. We take a very simple geometry and do it in super high resolution. Apply only a solid color as the texture, but not specularity, breaks, etc. Use a complex shader that contains. Then we create these simple shapes with the latest technology in lighting. Although we use these simple shapes, this will reveal enormous complexity. We mix low loyalty with high loyalty, giving us a nice mix between the two. [7]<br>
+Low poly is a kind of polygon organization with a relatively small number of polygons in 3D computer graphics. [8] We can see many low poly design approaches in real-time applications such as games. The term low poly is used in both a technical and descriptive sense; the number of polygons in a network is an important factor to optimize performance but can give an unwanted appearance of the resulting graph.<br> 
+For us, what makes the low poly look good is about embracing the simplicity of things. What makes modern low-poly art look so appealing is that low loyalty, combined with high loyalty. We take a very simple geometry and do it in super high resolution. Apply only a solid color as the texture, but not specularity, breaks, etc. Use a complex shader that contains. Then we create these simple shapes with the latest technology in lighting. Although we use these simple shapes, this will reveal enormous complexity. We mix low loyalty with high loyalty, giving us a nice mix between the two. [7]<br>
 
 ![image011](https://user-images.githubusercontent.com/56311970/71211163-94df9500-22bf-11ea-88c3-ed1302a5c6db.png)<br><br>
 
