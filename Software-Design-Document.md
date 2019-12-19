@@ -82,7 +82,7 @@ Users will see most operations. Users or gamers can look at the tutorial, play m
 
 <h4 id="cd">2.3.1 Class Diagram</h4>
 
-![image003](https://user-images.githubusercontent.com/56311970/71210564-382faa80-22be-11ea-81bc-7458adec7d2a.jpg)<br><br>
+![image003](https://user-images.githubusercontent.com/56311970/71210564-382faa80-22be-11ea-81bc-7458adec7d2a.jpg)<br>
 
 _**Figure 1: Class Diagram of Crashed Game**_ <br><br>
 
@@ -91,7 +91,7 @@ _**Figure 1**_ displays information about connections within the game.  Menu cla
 
 <h4 id="ad">2.3.2 Activity Diagram</h4>
 
-![image004](https://user-images.githubusercontent.com/56311970/71210802-ca37b300-22be-11ea-85b6-2062db699d80.jpg)<br><br>
+![image004](https://user-images.githubusercontent.com/56311970/71210802-ca37b300-22be-11ea-85b6-2062db699d80.jpg)<br>
 
 _**Figure 2: Activity Diagram of Crashed Game**_ <br><br>
 _**Figure 2**_ shows how the scenario generation works as an activity diagram. The user enters the game, she/he sees the car selection screen. If the user tries to proceed without selecting a car, another car selection screen pops-up. After selecting the car, the user has to select a map. If the map is playable, the system shall start the game.<br>
@@ -138,9 +138,9 @@ _**Figure 2**_ shows how the scenario generation works as an activity diagram. T
 
 <h2 id="ucr">3. USE CASE REALIZATIONS</h2>
 
-![image005](https://user-images.githubusercontent.com/56311970/71211031-55b14400-22bf-11ea-8a16-f283cdc70953.png)<br><br>
+![image005](https://user-images.githubusercontent.com/56311970/71211031-55b14400-22bf-11ea-8a16-f283cdc70953.png)<br>
 
-_**Figure 3: Use Case Realization Diagram**_ <br><br>
+_**Figure 3: Use Case Realization Diagram**_ <br>
 
 
 <h3 id="bdf">3.1 Brief Description of Figure</h3>
@@ -161,39 +161,39 @@ The user module is listed on what the user can do. Users can get some informatio
 
 ![image006](https://user-images.githubusercontent.com/56311970/71211107-7d081100-22bf-11ea-8f56-9a6eabe12db4.png)<br><br>
 
-_**Figure 1: Low Poly Tree - 1**_<br><br>
+_**Figure 1: Low Poly Tree - 1**_<br>
 
 ![image007](https://user-images.githubusercontent.com/56311970/71211144-8db88700-22bf-11ea-97ec-1a6e091eee92.png)<br><br>
 
-_**Figure 2: Low Poly Home**_<br><br>
+_**Figure 2: Low Poly Home**_<br>
 
 ![image008](https://user-images.githubusercontent.com/56311970/71211150-90b37780-22bf-11ea-85cc-1863c47fe77d.png)<br><br>
 
-_**Figure 3: Low Poly Tree - 2**_<br><br>
+_**Figure 3: Low Poly Tree - 2**_<br>
 
 ![image009](https://user-images.githubusercontent.com/56311970/71211153-91e4a480-22bf-11ea-8a7f-96278b46052c.png)
 
-_**Figure 4: Low Poly Rocks**_<br><br>
+_**Figure 4: Low Poly Rocks**_<br>
 
-![image010](https://user-images.githubusercontent.com/56311970/71211158-927d3b00-22bf-11ea-8620-711d3423e873.png)<br><br>
+![image010](https://user-images.githubusercontent.com/56311970/71211158-927d3b00-22bf-11ea-8620-711d3423e873.png)<br>
 
 _**Figure 5: Mustang Car Model**_<br><br>
 
 Low poly is a kind of polygon organization with a relatively small number of polygons in 3D computer graphics. [8] We can see many low poly design approaches in real-time applications such as games. The term low poly is used in both a technical and descriptive sense; the number of polygons in a network is an important factor to optimize performance but can give an unwanted appearance of the resulting graph.<br> 
 For us, what makes the low poly look good is about embracing the simplicity of things. What makes modern low-poly art look so appealing is that low loyalty, combined with high loyalty. We take a very simple geometry and do it in super high resolution. Apply only a solid color as the texture, but not specularity, breaks, etc. Use a complex shader that contains. Then we create these simple shapes with the latest technology in lighting. Although we use these simple shapes, this will reveal enormous complexity. We mix low loyalty with high loyalty, giving us a nice mix between the two. [7]<br>
 
-![image011](https://user-images.githubusercontent.com/56311970/71211163-94df9500-22bf-11ea-88c3-ed1302a5c6db.png)<br><br>
+![image011](https://user-images.githubusercontent.com/56311970/71211163-94df9500-22bf-11ea-88c3-ed1302a5c6db.png)<br>
 
 _**Figure 5: Low Poly Transitions and Subdivisions**_<br><br>
 
 We also consider polygons per units for the game objects. We can think of polygons as a limited resource. The number of polygons should reflect the objects in terms of their importance and size. Each time we divide the polygons of the object, we can see it clearly when it no longer appears as a sphere and putting them side by side is not a very harmonious image. However, if we reduce the size of the object relative to its subdivisions, we maintain the same amount of polygon as to how much space the object occupies. If we give the same amount of polygons to two objects, only one object is half the other. We gave this small object a higher resolution than the larger one in size. This is a very powerful technique to use when working with low poly.<br><br>
 The Crashed game project is planned to design different environments for the main story and car combat themed map. A map will contain different parts and will give a competitive experience about these environmental aspects with low poly graphics.<br><br>
 
-![image012](https://user-images.githubusercontent.com/56311970/71211167-9610c200-22bf-11ea-9505-4091a7866467.png)<br><br>
+![image012](https://user-images.githubusercontent.com/56311970/71211167-9610c200-22bf-11ea-9505-4091a7866467.png)<br>
 
 _**Figure 6: Crashed Sample Map Design with Low Poly Graphics**_<br><br>
 
-![image013](https://user-images.githubusercontent.com/56311970/71211168-9741ef00-22bf-11ea-8d6e-ecc0d0ad3fe3.png)<br><br>
+![image013](https://user-images.githubusercontent.com/56311970/71211168-9741ef00-22bf-11ea-8d6e-ecc0d0ad3fe3.png)<br>
 
 
 _**Figure 7: Landscape of Mountains**_<br><br>
