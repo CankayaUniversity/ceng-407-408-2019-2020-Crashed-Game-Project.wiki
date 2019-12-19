@@ -11,7 +11,7 @@
 [1.6 Overview](#ov)<br>
 
 ### [2.	DESIGN OVERVIEW](#od)
-[2.1 Overview](#sda)<br>
+[2.1 System Design Approach](#sda)<br>
 [2.2 Used Technologies](#ut)
 #### [2.3 Architecture Design of Simulation](#ads)
 [2.3.1 Class Diagram](#cd)<br>
