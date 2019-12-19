@@ -112,18 +112,18 @@ _**Figure 2**_ shows how the scenario generation works as an activity diagram. T
 **4.** The user can return to the main menu.<br>
 **5.** The user can start the game by selecting the play button.<br> 
 
-**Exception:**<br>
+**Exception:** <br>
 ● Multiplayer error due to cellular data or another external factor. <br>
 **Post Conditions:** None<br>
 **Priority:** High<br>
 
-h4 id="om">2.3.4 Options Menu</h4>
+<h4 id="om">2.3.4 Options Menu</h4>
 
-**Summary: ** The player can pause, continue and exit the game, change volume settings and display tutorial.<br>
+**Summary:** The player can pause, continue and exit the game, change volume settings and display tutorial.<br>
 
-**Actor: ** User<br>
+**Actor:** User<br>
 
-**Precondition: ** The user must start the game <br>
+**Precondition:** The user must start the game <br>
 
 **1.** The user can pause the game by selecting the options menu.<br>
 **2.** The user can continue the game by selecting the return button from the options menu.<br>
@@ -131,7 +131,7 @@ h4 id="om">2.3.4 Options Menu</h4>
 **4.** The user can change volume by selecting the options menu.<br>
 **5.** The user can exit the game by selecting the exit button from the options menu.<br><br>
 
-**Exception: ** <br>
+**Exception:** <br>
 ● None 
 **Post Conditions:** None<br>
 **Priority:** Medium<br>
