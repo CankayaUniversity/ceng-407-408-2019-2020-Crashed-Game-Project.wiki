@@ -93,7 +93,7 @@ _**Figure 1**_ displays information about connections within the game.  Menu cla
 
 ![image004](https://user-images.githubusercontent.com/56311970/71210802-ca37b300-22be-11ea-85b6-2062db699d80.jpg)<br><br>
 
-_**Figure 2 Activity Diagram of Crashed Game**_ <br>
+_**Figure 2: Activity Diagram of Crashed Game**_ <br><br>
 _**Figure 2**_ shows how the scenario generation works as an activity diagram. The user enters the game, she/he sees the car selection screen. If the user tries to proceed without selecting a car, another car selection screen pops-up. After selecting the car, the user has to select a map. If the map is playable, the system shall start the game.<br>
 
 h4 id="pm">2.3.3 Play Menu</h4>
@@ -137,6 +137,9 @@ h4 id="om">2.3.4 Options Menu</h4>
 **Priority:** Medium<br>
 
 <h2 id="ucr">3. USE CASE REALIZATIONS</h2>
+
+![image005](https://user-images.githubusercontent.com/56311970/71211031-55b14400-22bf-11ea-8a16-f283cdc70953.png)<br><br>
+
 <h3 id="bdf">3.1 Brief Description of Figure</h3>
 Components of CRASHED car combat game by Genesis Studios™ are shown in Figure.  The designed systems of the simulation are displayed in the block diagram in the figure. There three main components of the system and their sub-modules.<br>
 
@@ -153,34 +156,44 @@ The user module is listed on what the user can do. Users can get some informatio
 <h3 id="me">4.1 Modelling Environment</h3>
       The development environment of the Crashed Game Project will be Unity3D and certain tools. We will also use some kinds of assets from the Unity Asset Store to increase the game development speed for the Crashed Game Project. The environmental design of the game does not contain any adult content. We will use Blender 3D modeling software to model a realistic environment such as cars, homes, barriers, map, level design, and other stuff. For lighting, particle effects, sound effects and animations, we will use the Unity game engine while using FL Studio to create the game music and other sounds. Crashed Game Project will also include Blender tools to improve the 3D modeling experience. We will be using low poly design as a main theme in the Crashed Game Project. There are many reasons why we choose the low poly design. Low poly is a broad statement that all games you play today, including the modern computer and mobile games with the most graphics, are considered with this design concept. Because they all use the least possible amount of polygons to define the shape of an object. Then you can use normal maps, occlusion maps, textures, lighting tricks, etc. to make the object look like it has too much detail. In low poly design you get both performances because of details and polygons, and very nice shapes and good looking models. The following objects are the low poly design object samples from our Crashed Game Environment.<br><br>
 
-
+![image006](https://user-images.githubusercontent.com/56311970/71211107-7d081100-22bf-11ea-8f56-9a6eabe12db4.png)<br><br>
 
 _**Figure 1:** Low Poly Tree - 1 <br><br>_
 
+![image007](https://user-images.githubusercontent.com/56311970/71211144-8db88700-22bf-11ea-97ec-1a6e091eee92.png)<br><br>
 
 _**Figure 2:** Low Poly Home<br><br>_
 
+![image008](https://user-images.githubusercontent.com/56311970/71211150-90b37780-22bf-11ea-85cc-1863c47fe77d.png)<br><br>
 
 _**Figure 3:** Low Poly Tree - 2<br><br>_
 
+![image009](https://user-images.githubusercontent.com/56311970/71211153-91e4a480-22bf-11ea-8a7f-96278b46052c.png)
 
 _**Figure 4:** Low Poly Rocks<br><br>_
+
+![image010](https://user-images.githubusercontent.com/56311970/71211158-927d3b00-22bf-11ea-8620-711d3423e873.png)<br><br>_
+
+_**Figure 5:** Mustang Car Model<br><br>_
+
         Low poly is a kind of polygon organization with a relatively small number of polygons in 3D computer graphics. [8] We can see many low poly design approaches in real-time applications such as games. The term low poly is used in both a technical and descriptive sense; the number of polygons in a network is an important factor to optimize performance but can give an unwanted appearance of the resulting graph.<br> 
         For us, what makes the low poly look good is about embracing the simplicity of things. What makes modern low-poly art look so appealing is that low loyalty, combined with high loyalty. We take a very simple geometry and do it in super high resolution. Apply only a solid color as the texture, but not specularity, breaks, etc. Use a complex shader that contains. Then we create these simple shapes with the latest technology in lighting. Although we use these simple shapes, this will reveal enormous complexity. We mix low loyalty with high loyalty, giving us a nice mix between the two. [7]<br>
 
-_**Figure 5:** Low Poly Transitions and Subdivisions<br><br>_
+![image011](https://user-images.githubusercontent.com/56311970/71211163-94df9500-22bf-11ea-88c3-ed1302a5c6db.png)<br><br>
+
+_**Figure 5: Low Poly Transitions and Subdivisions**_<br><br>
 
        We also consider polygons per units for the game objects. We can think of polygons as a limited resource. The number of polygons should reflect the objects in terms of their importance and size. Each time we divide the polygons of the object, we can see it clearly when it no longer appears as a sphere and putting them side by side is not a very harmonious image. However, if we reduce the size of the object relative to its subdivisions, we maintain the same amount of polygon as to how much space the object occupies. If we give the same amount of polygons to two objects, only one object is half the other. We gave this small object a higher resolution than the larger one in size. This is a very powerful technique to use when working with low poly.<br>
         The Crashed game project is planned to design different environments for the main story and car combat themed map. A map will contain different parts and will give a competitive experience about these environmental aspects with low poly graphics.<br>
 
+![image012](https://user-images.githubusercontent.com/56311970/71211167-9610c200-22bf-11ea-9505-4091a7866467.png)<br><br>
 
-_**Figure 6::** Crashed Sample Map Design with Low Poly Graphics<br><br>_
+_**Figure 6: Crashed Sample Map Design with Low Poly Graphics**_<br><br>
+
+![image013](https://user-images.githubusercontent.com/56311970/71211168-9741ef00-22bf-11ea-8d6e-ecc0d0ad3fe3.png)<br><br>
 
 
-
-
-
-_**Figure 7::** Landscape of Mountains<br><br>_
+_**Figure 7: Landscape of Mountains**_<br><br>
 
 
 
