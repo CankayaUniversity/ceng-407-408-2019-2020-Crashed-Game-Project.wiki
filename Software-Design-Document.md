@@ -140,7 +140,7 @@ _**Figure 2**_ shows how the scenario generation works as an activity diagram. T
 
 ![image005](https://user-images.githubusercontent.com/56311970/71211031-55b14400-22bf-11ea-8a16-f283cdc70953.png)<br>
 
-_**Figure 3: Use Case Realization Diagram**_ <br>
+_**Figure 3: Use Case Realization Diagram**_ <br><br>
 
 
 <h3 id="bdf">3.1 Brief Description of Figure</h3>
@@ -163,17 +163,17 @@ The user module is listed on what the user can do. Users can get some informatio
 
 _**Figure 1: Low Poly Tree - 1**_<br>
 
-![image007](https://user-images.githubusercontent.com/56311970/71211144-8db88700-22bf-11ea-97ec-1a6e091eee92.png)<br><br>
+![image007](https://user-images.githubusercontent.com/56311970/71211144-8db88700-22bf-11ea-97ec-1a6e091eee92.png)<br>
 
-_**Figure 2: Low Poly Home**_<br>
+_**Figure 2: Low Poly Home**_<br><br>
 
-![image008](https://user-images.githubusercontent.com/56311970/71211150-90b37780-22bf-11ea-85cc-1863c47fe77d.png)<br><br>
+![image008](https://user-images.githubusercontent.com/56311970/71211150-90b37780-22bf-11ea-85cc-1863c47fe77d.png)<br>
 
-_**Figure 3: Low Poly Tree - 2**_<br>
+_**Figure 3: Low Poly Tree - 2**_<br><br>
 
-![image009](https://user-images.githubusercontent.com/56311970/71211153-91e4a480-22bf-11ea-8a7f-96278b46052c.png)
+![image009](https://user-images.githubusercontent.com/56311970/71211153-91e4a480-22bf-11ea-8a7f-96278b46052c.png)<br>
 
-_**Figure 4: Low Poly Rocks**_<br>
+_**Figure 4: Low Poly Rocks**_<br><br>
 
 ![image010](https://user-images.githubusercontent.com/56311970/71211158-927d3b00-22bf-11ea-8620-711d3423e873.png)<br>
 
