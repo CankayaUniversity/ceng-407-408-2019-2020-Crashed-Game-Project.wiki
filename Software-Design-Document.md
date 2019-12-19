@@ -114,8 +114,8 @@ _**Figure 2**_ shows how the scenario generation works as an activity diagram. T
 
 **Exception:**<br>
 ● Multiplayer error due to cellular data or another external factor. <br>
-**Post Conditions: **None<br>
-**Priority: **High<br>
+**Post Conditions:** None<br>
+**Priority:** High<br>
 
 h4 id="om">2.3.4 Options Menu</h4>
 
