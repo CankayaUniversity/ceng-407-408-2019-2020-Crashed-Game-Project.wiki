@@ -81,8 +81,8 @@ This game developed with Unity and Blender. The target platforms will be Windows
 Users will see most operations. Users or gamers can look at the tutorial, play multiplayer or singleplayer mode, and see whoever is playing their scores.<br>
 
 <h4 id="cd">2.3.1 Class Diagram</h4>
-![image003](https://user-images.githubusercontent.com/56311970/71208237-a6be3980-22b9-11ea-9ad2-fd7bfcdab664.jpg)<br>
-_**Figure 1** Class Diagram of Crashed Game_ <br>
+![image003](https://user-images.githubusercontent.com/56311970/71210564-382faa80-22be-11ea-81bc-7458adec7d2a.jpg)<br>
+_**Figure 1**_ Class Diagram of Crashed Game <br>
 
 _**Figure 1**_ displays information about connections within the game.  Menu class contains play and options buttons. Background class plays music when the user enters the game. This class also has a countdown and score text. The car class has NPC and user car information such as car speed, car number, and view of the car. Timer class starts and stops the in-game time. Object class has other in-game objects information. This information can be weapons x-y coordinates, the image of the tree or information about its velocity. The result class calculates and displays the winner of the game.<br> 
 
