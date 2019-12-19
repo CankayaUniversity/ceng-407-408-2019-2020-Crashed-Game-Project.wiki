@@ -140,6 +140,9 @@ _**Figure 2**_ shows how the scenario generation works as an activity diagram. T
 
 ![image005](https://user-images.githubusercontent.com/56311970/71211031-55b14400-22bf-11ea-8a16-f283cdc70953.png)<br><br>
 
+_**Figure 3: Use Case Realization Diagram**_ <br><br>
+
+
 <h3 id="bdf">3.1 Brief Description of Figure</h3>
 Components of CRASHED car combat game by Genesis Studios™ are shown in Figure.  The designed systems of the simulation are displayed in the block diagram in the figure. There three main components of the system and their sub-modules.<br>
 
