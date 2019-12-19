@@ -3,41 +3,41 @@
 ## CONTENTS
 
 ### [1. INTRODUCTION](#intro)
-[1.1 SCOPE](#sc)<br>
-[1.2 PURPOSE](#pp)<br>
-[1.3 GLOSSARY](#glos)<br>
-[1.4 INTENDED](#int)<br>
-[1.5 MOTIVATION](#mot)<br>
-[1.6 OVERVIEW](#ov)<br>
+[1.1 Scope](#sc)<br>
+[1.2 Purpose](#pp)<br>
+[1.3 Glossary](#glos)<br>
+[1.4 Intended Audience](#int)<br>
+[1.5 Motivation](#mot)<br>
+[1.6 Overview](#ov)<br>
 
 ### [2.	DESIGN OVERVIEW](#od)
-[2.1 SYSTEM DESIGN APPROACH](#sda)<br>
-[2.2 USED TECHNOLOGIES](#ut)
-#### [2.3 ARCHITECTURE DESIGN OF SIMULATION](#ads)
-[2.3.1 CLASS DIAGRAM](#cd)<br>
-[2.3.2 ACTIVITY DIAGRAM](#ad)<br>
-[2.3.3 PLAY MENU](#pm)<br>
-[2.3.4 OPTIONS MENU](#om)<br>
+[2.1 Overview](#sda)<br>
+[2.2 Used Technologies](#ut)
+#### [2.3 Architecture Design of Simulation](#ads)
+[2.3.1 Class Diagram](#cd)<br>
+[2.3.2 Activity Diagram](#ad)<br>
+[2.3.3 Play Menu Diagram](#pm)<br>
+[2.3.4 Options](#om)<br>
 
 ### [3.	USE CASE REALIZATIONS](#ucr)
-#### [3.1 BRIEF DESCRIPTION OF FIGURE](#bdf)
-[3.1.1 GRAPHICAL USER INTERFACE (GUI)](#gui)<br>
-[3.1.2 DATA SOURCE](#nip)<bs>
-[3.1.3 USER](#usr)<br>
+#### [3.1 Brief Description of Figure](#bdf)
+[3.1.1 Brief Description of Figure (GUI)](#gui)<br>
+[3.1.2 Data Source](#nip)<bs>
+[3.1.3 User](#usr)<br>
 
 
 ### [4.	ENVIRONMENT](#env)
-[4.1  MODELLING ENVIRONMENT](#me)
+[4.1  Modelling Environment](#me)
 
 ### [REFERENCES](#ref)
 
 <h2 id="intro">1. INTRODUCTION</h2>
 The Software Design Document includes information about how the software should be built. Details of the system include some graphical notations like: class diagrams, use case models etc. The aim of this document is to guide a design that could be easily understood by any relevant user reading this report.<br>
 
-<h3 id="sc">1.1 SCOPE</h3>
+<h3 id="sc">1.1 Scope</h3>
 Drawing on the fields of map and objects in it, Crashed Game aims to develop a computer game by Unity and Blender for graphics. We will use Artificial Intelligence and Machine Learning to do this. The Software Design Document all components and design of the system are described for each model. This documentation could be used as a guide for implementation.<br>
 
-<h3 id="pp">1.2 PURPOSE of Project</h3>
+<h3 id="pp">1.2 Purpose</h3>
 The concept of Crashed™ Games enables experience based on the retro car games and some types of car combat game. Purpose of this document is guiding to users throughout the development phase of the Crashed Game the other objective is to identify the software system designed to fulfill the requirements of the Software Requirements Specification document.<br>
 
 
@@ -57,39 +57,39 @@ The concept of Crashed™ Games enables experience based on the retro car games 
 | Use Case Diagram | A type of diagram in UML that represents the user’s interaction with the system.|
 
 
-<h3 id="int">1.4 INTENDED AUDIENCE</h3>
+<h3 id="int">1.4 Intended Audience</h3>
 Audience who will develop, thanks to the application which described in this document.<br>
 
-<h3 id="mot">1.5 MOTIVATION </h3>
+<h3 id="mot">1.5 Motivation </h3>
 We are senior students of the computer engineering department and we are interested in the game, artificial intelligence and machine learning. As a group, our goal in this project for those interested in combining game and machine learning to make a retro car combat game. We plan to run Windows on the computer. We also use unity and blender. We need to use C # programming language for Unity. We are also interested in low poly designs via Blender for graphic design.<br>
 
-<h3 id="ov">1.6 OVERVIEW</h3>
+<h3 id="ov">1.6 Overview</h3>
 This part provides us that get information about the contents of the rest of the document as follows:
 First of all, Section 1 informs us to get general information about The Software Design Document and gives information about how the software is built. Secondly, Section 2 describes the problems and shows the details of the structure of protection along with class architecture. Thirdly, Section 3 represents and explains the use-case diagram of the system that is designed with cases in the SRS document. Finally, Section 4 provides knowledge how we do modeling and mentions which modeling we used.<br>
 
 
 <h2 id="do">2. DESIGN OVERVIEW</h2>
-<h3 id="sda">2.1 SYSTEM DESIGN APPROACH</h3>
+<h3 id="sda">2.1 System Design Approach</h3>
 During the development of our group project, its name is Crashed, we aim to use the agile development method. In the development stage, our approach to Crashed is a very similar scrum method. The Scrum method offers a simple, flexible development as we did in our project. We also split our main work for finishing our game on time. In this way, it is possible to make some changes while we are working on them. We test the parts right after we finished them. This provides us fewer errors. Team members make short meetings every week to discuss what we can improve. Because of these reasons we develop our game with the agile method.<br>
 
 
-<h3 id="ut">2.2 USED TECHNOLOGIES</h3>
+<h3 id="ut">2.2 Used Technologies</h3>
 This game developed with Unity and Blender. The target platforms will be Windows and Android systems. The programming language of the game is mostly C#.
 
-<h3 id="ads">2.3 ARCHITECTURE DESIGN OF SIMULATION</h3>
+<h3 id="ads">2.3 Architecture Design of Simulation</h3>
 Users will see most operations. Users or gamers can look at the tutorial, play multiplayer or singleplayer mode, and see whoever is playing their scores.<br>
 
-<h4 id="cd">2.3.1 CLASS DIAGRAM</h4>
+<h4 id="cd">2.3.1 Class Diagram</h4>
 _**Figure 1** Class Diagram of Crashed Game <br>_
 
 _**Figure 1**_ displays information about connections within the game.  Menu class contains play and options buttons. Background class plays music when the user enters the game. This class also has a countdown and score text. The car class has NPC and user car information such as car speed, car number, and view of the car. Timer class starts and stops the in-game time. Object class has other in-game objects information. This information can be weapons x-y coordinates, the image of the tree or information about its velocity. The result class calculates and displays the winner of the game.<br> 
 
 
-<h4 id="ad">2.3.2 ACTIVITY DIAGRAM</h4>
+<h4 id="ad">2.3.2 Activity Diagram</h4>
 _**Figure 2** Activity Diagram of Crashed Game<br>_
 _**Figure 2**_ shows how the scenario generation works as an activity diagram. The user enters the game, she/he sees the car selection screen. If the user tries to proceed without selecting a car, another car selection screen pops-up. After selecting the car, the user has to select a map. If the map is playable, the system shall start the game.<br>
 
-h4 id="pm">2.3.3 PLAY MENU</h4>
+h4 id="pm">2.3.3 Play Menu</h4>
 
 **Summary:** This system is used by the player. The player can select his/her car, determine the car color, and choose the map. <br>
 
@@ -110,7 +110,7 @@ h4 id="pm">2.3.3 PLAY MENU</h4>
 **Post Conditions: **None<br>
 **Priority: **High<br>
 
-h4 id="om">2.3.4 OPTIONS MENU</h4>
+h4 id="om">2.3.4 Options Menu</h4>
 
 **Summary: ** The player can pause, continue and exit the game, change volume settings and display tutorial.<br>
 
@@ -130,20 +130,20 @@ h4 id="om">2.3.4 OPTIONS MENU</h4>
 **Priority:** Medium<br>
 
 <h2 id="ucr">3. USE CASE REALIZATIONS</h2>
-<h3 id="bdf">3.1 BRIEF DESCRIPTION OF FIGURE</h3>
+<h3 id="bdf">3.1 Brief Description of Figure</h3>
 Components of CRASHED car combat game by Genesis Studios™ are shown in Figure.  The designed systems of the simulation are displayed in the block diagram in the figure. There three main components of the system and their sub-modules.<br>
 
-<h4 id="gui">3.1.1 GRAPHICAL USER INTERFACE (GUI)</h4>
+<h4 id="gui">3.1.1 Graphical User Interface (GUI)</h4>
 The GUI module consists of the general design of the system. It manages and guides the user interactions with the system. There is one submodule of it, and this is the Main Menu. Main Menu has four submodules. These are Play Multiplayer, Play Single-player, Options and Quit. Play Multiplayer and Single Player mode has Selections module. That has some submodules. These are Select Map, Select Car and Select Car Color. In a nutshell Main Menu that guides the user in the system. <br>
 
-<h4 id="ds">3.1.2 DATA SOURCE</h4>
+<h4 id="ds">3.1.2 Data Source</h4>
 The data source module consists of the data that the system retrieves from servers to use in the system. This has Car Combat Game Data.<br>
 
-<h4 id="usr">3.1.3 USER</h4>
+<h4 id="usr">3.1.3 User</h4>
 The user module is listed on what the user can do. Users can get some information about the game and the system.
 
 <h2 id="env">4. ENVIRONMENT </h2>
-<h3 id="me">4.1 MODELLING ENVIRONMENT </h3>
+<h3 id="me">4.1 Modelling Environment</h3>
       The development environment of the Crashed Game Project will be Unity3D and certain tools. We will also use some kinds of assets from the Unity Asset Store to increase the game development speed for the Crashed Game Project. The environmental design of the game does not contain any adult content. We will use Blender 3D modeling software to model a realistic environment such as cars, homes, barriers, map, level design, and other stuff. For lighting, particle effects, sound effects and animations, we will use the Unity game engine while using FL Studio to create the game music and other sounds. Crashed Game Project will also include Blender tools to improve the 3D modeling experience. We will be using low poly design as a main theme in the Crashed Game Project. There are many reasons why we choose the low poly design. Low poly is a broad statement that all games you play today, including the modern computer and mobile games with the most graphics, are considered with this design concept. Because they all use the least possible amount of polygons to define the shape of an object. Then you can use normal maps, occlusion maps, textures, lighting tricks, etc. to make the object look like it has too much detail. In low poly design you get both performances because of details and polygons, and very nice shapes and good looking models. The following objects are the low poly design object samples from our Crashed Game Environment.<br><br>
 
 
