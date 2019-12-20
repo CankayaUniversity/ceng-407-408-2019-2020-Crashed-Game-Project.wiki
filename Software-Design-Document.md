@@ -1,8 +1,8 @@
 # Software Design Document 
 
-## CONTENTS
+## Table of Contents
 
-### [1. INTRODUCTION](#intro)
+### [1. Introduction](#intro)
 [1.1 Scope](#sc)<br>
 [1.2 Purpose](#pp)<br>
 [1.3 Glossary](#glos)<br>
@@ -10,7 +10,7 @@
 [1.5 Motivation](#mot)<br>
 [1.6 Overview](#ov)<br>
 
-### [2.	DESIGN OVERVIEW](#od)
+### [2.	Desing Overview](#od)
 [2.1 System Design Approach](#sda)<br>
 [2.2 Used Technologies](#ut)
 #### [2.3 Architecture Design of Simulation](#ads)
@@ -19,19 +19,19 @@
 [2.3.3 Play Menu Diagram](#pm)<br>
 [2.3.4 Options](#om)<br>
 
-### [3.	USE CASE REALIZATIONS](#ucr)
+### [3.	Use Case Realizations](#ucr)
 #### [3.1 Brief Description of Figure](#bdf)
 [3.1.1 Brief Description of Figure (GUI)](#gui)<br>
 [3.1.2 Data Source](#nip)<bs>
 [3.1.3 User](#usr)<br>
 
 
-### [4.	ENVIRONMENT](#env)
+### [4.	Environment](#env)
 [4.1  Modelling Environment](#me)
 
-### [REFERENCES](#ref)
+### [References](#ref)
 
-<h2 id="intro">1. INTRODUCTION</h2>
+<h2 id="intro">1. Introduction</h2>
 The Software Design Document includes information about how the software should be built. Details of the system include some graphical notations like: class diagrams, use case models etc. The aim of this document is to guide a design that could be easily understood by any relevant user reading this report.<br>
 
 <h3 id="sc">1.1 Scope</h3>
@@ -68,7 +68,7 @@ This part provides us that get information about the contents of the rest of the
 First of all, Section 1 informs us to get general information about The Software Design Document and gives information about how the software is built. Secondly, Section 2 describes the problems and shows the details of the structure of protection along with class architecture. Thirdly, Section 3 represents and explains the use-case diagram of the system that is designed with cases in the SRS document. Finally, Section 4 provides knowledge how we do modeling and mentions which modeling we used.<br>
 
 
-<h2 id="do">2. DESIGN OVERVIEW</h2>
+<h2 id="do">2. Design Overview</h2>
 <h3 id="sda">2.1 System Design Approach</h3>
 During the development of our group project, its name is Crashed, we aim to use the agile development method. In the development stage, our approach to Crashed is a very similar scrum method. The Scrum method offers a simple, flexible development as we did in our project. We also split our main work for finishing our game on time. In this way, it is possible to make some changes while we are working on them. We test the parts right after we finished them. This provides us fewer errors. Team members make short meetings every week to discuss what we can improve. Because of these reasons we develop our game with the agile method.<br>
 
@@ -136,7 +136,7 @@ _**Figure 2**_ shows how the scenario generation works as an activity diagram. T
 **Post Conditions:** None<br>
 **Priority:** Medium<br>
 
-<h2 id="ucr">3. USE CASE REALIZATIONS</h2>
+<h2 id="ucr">3. Use Case Realizations</h2>
 
 ![image005](https://user-images.githubusercontent.com/56311970/71211031-55b14400-22bf-11ea-8a16-f283cdc70953.png)<br>
 
@@ -155,7 +155,7 @@ The data source module consists of the data that the system retrieves from serve
 <h4 id="usr">3.1.3 User</h4>
 The user module is listed on what the user can do. Users can get some information about the game and the system.
 
-<h2 id="env">4. ENVIRONMENT </h2>
+<h2 id="env">4. Environment</h2>
 <h3 id="me">4.1 Modelling Environment</h3>
       The development environment of the Crashed Game Project will be Unity3D and certain tools. We will also use some kinds of assets from the Unity Asset Store to increase the game development speed for the Crashed Game Project. The environmental design of the game does not contain any adult content. We will use Blender 3D modeling software to model a realistic environment such as cars, homes, barriers, map, level design, and other stuff. For lighting, particle effects, sound effects and animations, we will use the Unity game engine while using FL Studio to create the game music and other sounds. Crashed Game Project will also include Blender tools to improve the 3D modeling experience. We will be using low poly design as a main theme in the Crashed Game Project. There are many reasons why we choose the low poly design. Low poly is a broad statement that all games you play today, including the modern computer and mobile games with the most graphics, are considered with this design concept. Because they all use the least possible amount of polygons to define the shape of an object. Then you can use normal maps, occlusion maps, textures, lighting tricks, etc. to make the object look like it has too much detail. In low poly design you get both performances because of details and polygons, and very nice shapes and good looking models. The following objects are the low poly design object samples from our Crashed Game Environment.<br><br>
 
@@ -200,7 +200,7 @@ _**Figure 7: Landscape of Mountains**_<br><br>
 
 
 
-<h2 id="ref">REFERENCES</h2>
+<h2 id="ref">References</h2>
 
 [1] Unity3D Machine Learning<br><br>
 https://unity3d.com/machine-learning<br><br>
@@ -219,5 +219,6 @@ https://sundaysundae.co/how-to-make-low-poly-look-good/<br><br>
 [8] Low Poly Aesthetic, Low Poly Design Concept and Description<br><br>
 https://www.wikizeroo.org/index.php?q=aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvTG93X3BvbHk<br><br>
 
+![gen](https://user-images.githubusercontent.com/36234545/67634304-16700380-f8cb-11e9-9dd1-dcffb684a561.png)
 
 **All Rights Reserved. Genesis Studios™ 2019**
