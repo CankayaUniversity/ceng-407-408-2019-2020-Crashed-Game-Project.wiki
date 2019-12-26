@@ -14,6 +14,16 @@ Crashed is vehicular combat(also known as car combat) racing video game availabl
 http://www.crashedgame.site
 
 
+[Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/files/4002713/Project.pdf)
+
+[Project Website](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/files/4002767/web.pdf)
+
+[Litareture Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/files/4002699/litareture.pdf)
+
+[Software Requirements Specification](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/files/4002720/srs.pdf)
+
+[Software Design Document](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/files/4002722/sdd.pdf)
+
 <h3>Advisor</h3>
 
 **Abdül Kadir Görür**<br>
@@ -44,17 +54,6 @@ c1511035@student.cankaya.edu.tr
 ![gen](https://user-images.githubusercontent.com/36234545/67634304-16700380-f8cb-11e9-9dd1-dcffb684a561.png)
 
 
-[Welcome to Crashed™ Wiki ](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/files/4002749/home.pdf)
-
-[Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/files/4002713/Project.pdf)
-
-[Project Website](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/files/4002767/web.pdf)
-
-[Litareture Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/files/4002699/litareture.pdf)
-
-[Software Requirements Specification](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/files/4002720/srs.pdf)
-
-[Software Design Document](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/files/4002722/sdd.pdf)
 
 
 
