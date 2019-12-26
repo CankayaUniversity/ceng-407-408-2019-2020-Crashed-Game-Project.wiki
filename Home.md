@@ -16,11 +16,12 @@ http://www.crashedgame.site
 
 [Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/files/4002713/Project.pdf)
 
-[Litareture Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/files/4002699/litareture.pdf)
+[Litareture Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/files/4003350/Literature.Review.FINAL.pdf)
 
-[Software Requirements Specification](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/files/4002720/srs.pdf)
+[Software Requirements Specification](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/files/4003351/SRS.AI.ADDED.DONE.02.12.2019.pdf)
 
-[Software Design Document](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/files/4002722/sdd.pdf)
+[Software Design Document](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/files/4003352/SDD.FINAL.1.pdf)
+
 
 <h3>Advisor</h3>
 
