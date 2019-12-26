@@ -42,6 +42,6 @@ c1511035@student.cankaya.edu.tr
 
 ![gen](https://user-images.githubusercontent.com/36234545/67634304-16700380-f8cb-11e9-9dd1-dcffb684a561.png)
 
-[home.pdf](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/files/4002686/home.pdf)
+
 
 **All Rights Reserved. Genesis Studios™ 2019**
