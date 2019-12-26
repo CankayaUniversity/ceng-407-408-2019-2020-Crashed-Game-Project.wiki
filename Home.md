@@ -8,8 +8,7 @@
 
 [Software Design Document](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/files/4002722/sdd.pdf)
 
+[Project Website](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/files/4002767/web.pdf)
 
-### Project Website<br>
-http://www.crashedgame.site
 
 
