@@ -9,6 +9,9 @@ Detailed information about the course can be found from the following link;
 
 Crashed is vehicular combat(also known as car combat) racing video game available on pc platforms. Crashed allows players to play multiplayer and singleplayer modes where the objectives of gameplay include vehicles, armed with weapons such as machine guns, lasers, missiles, rocket launchers, and other improvised weapons, trying to crash cars controlled by the PC(Bots) or by opposing players. In the singleplayer mode of the game, the opponent players(bots) are controlled by Artificial Intelligence. There are many kinds of maps in this game in which every map has its own variety of difficulties, and game themes such as sunny, snowy and rainy, etc. Players are trying to beat opponents by using the in-game weapons while competing. There are also many ramps and obstacles in the several maps, each map has its own and specialized obstacles such as rolling snowballs and slippery ground might be in the snow-themed map. Since the number of rounds increases playing time and competition, the player with the ten points wins the game.
 
+
+[Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/files/4002713/Project.pdf)
+
 [Litareture Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/files/4002699/litareture.pdf)
 
 ### Project Website<br>
