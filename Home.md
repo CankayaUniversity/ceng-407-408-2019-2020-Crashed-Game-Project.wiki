@@ -13,6 +13,7 @@ Crashed is vehicular combat(also known as car combat) racing video game availabl
 ### Project Website<br>
 http://www.crashedgame.site
 
+[Project Report Crashed™ Game Project](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/files/4005993/rapor.birlestirilmis.yeni.pdf)
 
 [Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/files/4002713/Project.pdf)
 
