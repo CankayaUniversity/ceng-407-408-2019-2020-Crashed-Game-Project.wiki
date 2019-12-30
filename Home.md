@@ -17,7 +17,7 @@ http://www.crashedgame.site
 
 [Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/files/4002713/Project.pdf)
 
-[Litareture Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/files/4003350/Literature.Review.FINAL.pdf)
+[Litareture Review](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/files/4003350/Literature.Review.FINAL.pdf)
 
 [Software Requirements Specification](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/files/4003351/SRS.AI.ADDED.DONE.02.12.2019.pdf)
 
