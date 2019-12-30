@@ -9,11 +9,13 @@ Detailed information about the course can be found from the following link;
 
 Crashed is vehicular combat(also known as car combat) racing video game available on pc platforms. Crashed allows players to play multiplayer and singleplayer modes where the objectives of gameplay include vehicles, armed with weapons such as machine guns, lasers, missiles, rocket launchers, and other improvised weapons, trying to crash cars controlled by the PC(Bots) or by opposing players. In the singleplayer mode of the game, the opponent players(bots) are controlled by Artificial Intelligence. There are many kinds of maps in this game in which every map has its own variety of difficulties, and game themes such as sunny, snowy and rainy, etc. Players are trying to beat opponents by using the in-game weapons while competing. There are also many ramps and obstacles in the several maps, each map has its own and specialized obstacles such as rolling snowballs and slippery ground might be in the snow-themed map. Since the number of rounds increases playing time and competition, the player with the ten points wins the game.
 
-
+***
 ### Project Website<br>
 http://www.crashedgame.site
+***
 
-[Project Report Crashed™ Game Project](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/files/4006000/Project.pdf)
+### Project Document Files<br>
+[Project Report of the Crashed™ Game Project](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/files/4010731/Report-Final.pdf)
 
 [Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/files/4002713/Project.pdf)
 
@@ -22,7 +24,7 @@ http://www.crashedgame.site
 [Software Requirements Specification](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/files/4003351/SRS.AI.ADDED.DONE.02.12.2019.pdf)
 
 [Software Design Document](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/files/4009751/SDD.pdf)
-
+***
 
 <h3>Advisor</h3>
 
@@ -50,7 +52,7 @@ c1511050@student.cankaya.edu.tr
 **Alparslan Merthan Karadeniz**<br>
 c1511035@student.cankaya.edu.tr
 (merthan6)
-
+***
 ![gen](https://user-images.githubusercontent.com/36234545/67634304-16700380-f8cb-11e9-9dd1-dcffb684a561.png)
 
 
