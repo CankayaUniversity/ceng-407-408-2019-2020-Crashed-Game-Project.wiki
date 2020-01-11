@@ -24,6 +24,8 @@ http://www.crashedgame.site
 [Software Requirements Specification](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/files/4003351/SRS.AI.ADDED.DONE.02.12.2019.pdf)
 
 [Software Design Document](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/files/4009751/SDD.pdf)
+
+[Power Point Presentation](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/files/4049940/SUNUM_FINAL.pptx)
 ***
 
 <h3>Advisor</h3>
