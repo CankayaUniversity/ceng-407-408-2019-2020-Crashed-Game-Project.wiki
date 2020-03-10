@@ -45,7 +45,7 @@ c1311017@student.cankaya.edu.tr
 
 **Yunus İzgen Ün**<br>
 c1211054@student.cankaya.edu.tr
-(heraklezy)
+(ynsizgen)
 
 **İlker Seyis**<br>
 c1511050@student.cankaya.edu.tr
