@@ -34,21 +34,21 @@
 
       * [5.1.1.1 Play Single Player (GUI.STRTS_BTN) ](#5111)
 
-      * [2.2 Options](#options)
+      * [5.1.1.2 Play Multiplayer (GUI.STRTM_BTN)](#5112)
 
-      * [2.2 Options](#options)
+      * [5.1.1.3 Tutorial (GUI.TUT_BTN)](#5113)
 
-      * [2.2 Options](#options)
+      * [5.1.1.4 Exit Button (GUI.EXT_BTN) ](#5114)
 
-      * [2.2 Options](#options)
+      * [5.1.1.5 Pause Button (GUI.P_BTN)](#5115)
 
-      * [2.2 Options](#options)
+      * [5.1.1.6 Continue Button (GUI.CNT_BTN)](#5116)
 
-      * [2.2 Options](#options)
+      * [5.1.1.7 Change Volume Setting Button (GUI.CVS_BTN)](#5117)
 
-      * [2.2 Options](#options)
+      * [5.1.1.8 Music On/Off Button (GUI.MOF_BTN)](#5118)
 
-      * [2.2 Options](#options)
+      * [5.1.1.9 Select Car Button (GUI.SC_BTN)](#5119)
 
       * [2.2 Options](#options)
 
@@ -216,6 +216,8 @@ requirements will come off later in this document.
 
 
 # 5. TEST DESIGN SPECIFICATIONS
+
+<a name="51"/>
 
 ## 5.1 Graphical User Interface (GUI)
 
