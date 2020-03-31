@@ -50,19 +50,17 @@
 
       * [5.1.1.9 Select Car Button (GUI.SC_BTN)](#5119)
 
-      * [2.2 Options](#options)
+      * [5.1.1.10 Select Map Button (GUI.SM_BTN)](#51110)
 
-      * [2.2 Options](#options)
+      * [5.1.1.11 Select Color Button (GUI.SCLR_BTN)](#51111)
 
-      * [2.2 Options](#options)
+      * [5.1.1.12 Credits Button (GUI.CR_BTN)](#51112)
 
-      * [2.2 Options](#options)
+      * [5.1.1.13 Display Score (GUI.DS_PNL)](#51113)
 
-      * [2.2 Options](#options)
+      * [5.1.1.14 Start (GUI.STR_BTN)](#51114)
 
-      * [2.2 Options](#options)
-
-   * [2.2 Options](#options)
+   * [5.1.2 Test Cases](#512)
 
       * [2.2 Options](#options)
 
