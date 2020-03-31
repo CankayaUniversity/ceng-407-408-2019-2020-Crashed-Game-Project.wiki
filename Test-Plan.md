@@ -144,6 +144,8 @@
 
 ## 1.1 VersionControl
 
+![version control](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/blob/master/img/1.1.png)
+
 ## 1.2 Overview
 
 Users of X games specified in the SRS document will test the game. Buttons, objects, and NPC’s of the game will be tested.
@@ -152,6 +154,8 @@ Users of X games specified in the SRS document will test the game. Buttons, obje
 This document contains the test plan of the use cases, test cases, and test design features.
 
 ## 1.4 Terminology
+
+![terminology](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/blob/master/img/1.4.png)
 
 # 2. FEATURES TO BE TESTED
 
@@ -262,6 +266,12 @@ Player clicks the Start button and the game will be start.
 
 5.1.2 Test Cases
 
+![test cases](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/blob/master/img/5.1.2.png)
+
+![test cases 2](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/blob/master/img/5.1.2(2).png)
+
+![test cases 3](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/blob/master/img/5.1.2(3).png)
+
 ## 5.2 Single Player (SP)
 
 ### 5.2.1 Subfeatures to be tested
@@ -271,6 +281,8 @@ Player can explore the scene. Player can roam the map and use the weapons.
 
 ### 5.2.2 Test Cases
 
+![test cases](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/blob/master/img/5.2.2.png)
+
 ## 5.3 Multi Player (MP) 
 ### 5.3.1 Subfeatures to be tested
 
@@ -278,63 +290,124 @@ Player can explore the scene. Player can roam the map and use the weapons.
 
 Player can explore the scene. Player can roam the map and use the weapons.
 
+### 5.3.2 Test Cases
+
+![test cases](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/blob/master/img/5.3.2.png)
+
 # 6. Detailed Test Cases
 
 ## 6.1 GUI.STRTS_BTN.01
 
+![detail](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/blob/master/img/6.1.png)
+
 ## 6.2 GUI.STRTM_BTN.01
+
+![detail](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/blob/master/img/6.2.png)
 
 ## 6.3 GUI.TUT_BTN.01
 
+![detail](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/blob/master/img/6.3.png)
+
 ## 6.4 GUI.EXT_BTN.01
+
+![detail](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/blob/master/img/6.4.png)
 
 ## 6.5 GUI.P_BTN.01
 
+![detail](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/blob/master/img/6.5.png)
+
 ## 6.6 GUI.CNT_BTN.01
+
+![detail](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/blob/master/img/6.6.png)
 
 ## 6.7 GUI.CVS_BTN.01
 
+![detail](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/blob/master/img/6.7.png)
+
 ## 6.8 GUI.MOF_BTN.01
+
+![detail](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/blob/master/img/6.8.png)
 
 ## 6.9 GUI.SC_BTN.01
 
+![detail](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/blob/master/img/6.9.png)
+
 ## 6.10 GUI.SM_BTN.01
+
+![detail](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/blob/master/img/6.10.png)
 
 ## 6.11 GUI.SCLR_BTN.01
 
+![detail](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/blob/master/img/6.11.png)
+
 ## 6.12 GUI.CR_BTN.01
+
+![detail](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/blob/master/img/6.12.png)
 
 ## 6.13 GUI.DS_PNL.01
 
+![detail](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/blob/master/img/6.13.png)
+
 ## 6.14 GUI.STR_BTN.01
+
+![detail](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/blob/master/img/6.14.png)
 
 ## 6.15 SP.EXM.01
 
+![detail](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/blob/master/img/6.15.png)
+
 ## 6.16 SP.EXM.02
+
+![detail](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/blob/master/img/6.16.png)
 
 ## 6.17 SP.EXM.03
 
+![detail](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/blob/master/img/6.17.png)
+
 ## 6.18 SP.EXM.04
+
+![detail](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/blob/master/img/6.18.png)
 
 ## 6.19 SP.EXM.05
 
+![detail](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/blob/master/img/6.19.png)
+
 ## 6.20 MP.EXM.01
+
+![detail](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/blob/master/img/6.20.png)
 
 ## 6.21 MP.EXM.02
 
+![detail](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/blob/master/img/6.21.png)
+
 ## 6.22 MP.EXM.03
+
+![detail](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/blob/master/img/6.22.png)
 
 ## 6.23 MP.EXM.04
 
+![detail](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/blob/master/img/6.23.png)
+
 ## 6.24 MP.EXM.05
+
+![detail](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/blob/master/img/6.24.png)
 
 ## 6.25 MP.EXM.06
 
+![detail](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/blob/master/img/6.25.png)
+
 ## 6.26 MP.EXM.07
+
+![detail](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/blob/master/img/6.26.png)
 
 ## 6.27 MP.EXM.08
 
+![detail](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/blob/master/img/6.27.png)
+
 ## 6.28 MP.EXM.09
+
+![detail](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/blob/master/img/6.28.png)
 
 ## 6.29 MP.EXM.10
 
+![detail](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/blob/master/img/6.29.png)
