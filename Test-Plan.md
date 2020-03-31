@@ -32,109 +32,111 @@
 
       * [5.1.1 Subfeatures to be tested ](#511)
 
-      * [5.1.1.1 Play Single Player (GUI.STRTS_BTN) ](#5111)
+         * [5.1.1.1 Play Single Player (GUI.STRTS_BTN) ](#5111)
 
-      * [5.1.1.2 Play Multiplayer (GUI.STRTM_BTN)](#5112)
+         * [5.1.1.2 Play Multiplayer (GUI.STRTM_BTN)](#5112)
 
-      * [5.1.1.3 Tutorial (GUI.TUT_BTN)](#5113)
+         * [5.1.1.3 Tutorial (GUI.TUT_BTN)](#5113)
 
-      * [5.1.1.4 Exit Button (GUI.EXT_BTN) ](#5114)
+         * [5.1.1.4 Exit Button (GUI.EXT_BTN) ](#5114)
 
-      * [5.1.1.5 Pause Button (GUI.P_BTN)](#5115)
+         * [5.1.1.5 Pause Button (GUI.P_BTN)](#5115)
 
-      * [5.1.1.6 Continue Button (GUI.CNT_BTN)](#5116)
+         * [5.1.1.6 Continue Button (GUI.CNT_BTN)](#5116)
 
-      * [5.1.1.7 Change Volume Setting Button (GUI.CVS_BTN)](#5117)
+         * [5.1.1.7 Change Volume Setting Button (GUI.CVS_BTN)](#5117)
 
-      * [5.1.1.8 Music On/Off Button (GUI.MOF_BTN)](#5118)
+         * [5.1.1.8 Music On/Off Button (GUI.MOF_BTN)](#5118)
 
-      * [5.1.1.9 Select Car Button (GUI.SC_BTN)](#5119)
+         * [5.1.1.9 Select Car Button (GUI.SC_BTN)](#5119)
 
-      * [5.1.1.10 Select Map Button (GUI.SM_BTN)](#51110)
+         * [5.1.1.10 Select Map Button (GUI.SM_BTN)](#51110)
 
-      * [5.1.1.11 Select Color Button (GUI.SCLR_BTN)](#51111)
+         * [5.1.1.11 Select Color Button (GUI.SCLR_BTN)](#51111)
 
-      * [5.1.1.12 Credits Button (GUI.CR_BTN)](#51112)
+         * [5.1.1.12 Credits Button (GUI.CR_BTN)](#51112)
 
-      * [5.1.1.13 Display Score (GUI.DS_PNL)](#51113)
+         * [5.1.1.13 Display Score (GUI.DS_PNL)](#51113)
 
-      * [5.1.1.14 Start (GUI.STR_BTN)](#51114)
+         * [5.1.1.14 Start (GUI.STR_BTN)](#51114)
 
-   * [5.1.2 Test Cases](#512)
+      * [5.1.2 Test Cases](#512)
 
-      * [2.2 Options](#options)
+   * [5.2 Single Player (SP)](#options)
 
-      * [2.2 Options](#options)
+      * [5.2.1 Subfeatures to be tested ](#521)
 
-      * [2.2 Options](#options)
+         * [5.2.1.1 Explore Map (SP.EXM](#5211)
 
-     [2.2 Options](#options)
+      * [5.2.2 Test Cases](#522)
 
-      * [2.2 Options](#options)
+   * [5.3 Multi Player (MP) ](#53)
 
-      * [2.2 Options](#options)
+      * [5.3.1 Subfeatures to be tested ](#531)
 
-      * [2.2 Options](#options)
+         * [5.3.1.1 Explore Map (MP.EXM) ](#531)
 
-* 6 Detailed Test Cases
+      * [5.3.2 Test Cases ](#532)
 
-   * 6.1 GUI.STRTS_BTN.01
+* [6. Detailed Test Cases ](#6)
 
-   * 6.2 GUI.STRTM_BTN.01
+   * [6.1 GUI.STRTS_BTN.01 ](#61)
 
-   * 6.3 GUI.TUT_BTN.01
+   * 6.2 GUI.STRTM_BTN.01 ](#62)
 
-   * 6.4 GUI.EXT_BTN.01
+   * [6.3 GUI.TUT_BTN.01 ](#63)
 
-   * 6.5 GUI.P_BTN.01
+   * [6.4 GUI.EXT_BTN.01 ](#64)
 
-   * 6.6 GUI.CNT_BTN.01
+   * [6.5 GUI.P_BTN.01 ](#65)
 
-   * 6.7 GUI.CVS_BTN.01
+   * [6.6 GUI.CNT_BTN.01 ](#66)
 
-   * 6.8 GUI.MOF_BTN.01
+   * [6.7 GUI.CVS_BTN.01 ](#6)
 
-   * 6.9 GUI.SC_BTN.01
+   * [6.8 GUI.MOF_BTN.01 ](#6)
 
-   * 6.10 GUI.SM_BTN.01
+   * [6.9 GUI.SC_BTN.01 ](#6)
 
-   * 6.11 GUI.SCLR_BTN.01
+   * [6.10 GUI.SM_BTN.01 ](#6)
 
-   * 6.12 GUI.CR_BTN.01
+   * [6.11 GUI.SCLR_BTN.01 ](#6)
 
-   * 6.13 GUI.DS_PNL.01
+   * [6.12 GUI.CR_BTN.01 ](#6)
 
-   * 6.14 GUI.STR_BTN.01
+   * [6.13 GUI.DS_PNL.01 ](#6)
 
-   * 6.15 SP.EXM.01
+   * [6.14 GUI.STR_BTN.01 ](#6)
 
-   * 6.16 SP.EXM.02
+   * [6.15 SP.EXM.01 ](#6)
 
-   * 6.17 SP.EXM.03
+   * [6.16 SP.EXM.02 ](#6)
 
-   * 6.18 SP.EXM.04
+   * [6.17 SP.EXM.03 ](#6)
 
-   * 6.19 SP.EXM.05
+   * [6.18 SP.EXM.04 ](#6)
 
-   * 6.20 MP.EXM.01
+   * [6. Detailed Test Cases ](#6)
 
-   * 6.21 MP.EXM.02
+   * [6. Detailed Test Cases ](#6)
 
-   * 6.22 MP.EXM.03
+   * [6. Detailed Test Cases ](#6)
 
-   * 6.23 MP.EXM.04
+   * [6. Detailed Test Cases ](#6)
 
-   * 6.24 MP.EXM.05
+   * [6. Detailed Test Cases ](#6)
 
-   * 6.25 MP.EXM.06
+   * [6. Detailed Test Cases ](#6)
 
-   * 6.26 MP.EXM.07
+   * [6. Detailed Test Cases ](#6)
 
-   * 6.27 MP.EXM.08
+   * [6. Detailed Test Cases ](#6)
 
-   * 6.28 MP.EXM.09
+   * [6. Detailed Test Cases ](#6)
 
-   * 6.29 MP.EXM.10
+   * [6. Detailed Test Cases ](#6)
+
+   * [6. Detailed Test Cases ](#6)
 
 <a name="introduction"/>
 
