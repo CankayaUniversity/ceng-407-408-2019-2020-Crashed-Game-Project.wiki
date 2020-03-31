@@ -1,0 +1,337 @@
+## Table of Contents
+
+1. INTRODUCTION	
+
+1.1 VersionControl
+
+1.2 Overview
+
+1.3 Scope
+
+1.4 Terminology	
+
+2. FEATURES TO BE TESTED
+	
+2.1 Graphical User Interface (GUI)
+	
+2.2 Options (OPT)
+	
+2.3 Single Player Mode (SPM)
+
+2.4 Multi Player Mode (MPM)
+3. ITEM PASS/FAIL CRITERIA
+
+3.1 Exit Criteria
+
+* 4. REFERENCES
+
+* 5. TEST DESIGN SPECIFICATIONS
+
+5.1 Graphical User Interface (GUI)
+
+5.1.1 Subfeatures to be tested
+
+5.1.1.1 Play Single Player (GUI.STRTS_BTN)
+
+5.1.1.2 Play Multiplayer (GUI.STRTM_BTN)
+
+5.1.1.3 Tutorial (GUI.TUT_BTN)
+
+5.1.1.4 Exit Button (GUI.EXT_BTN)
+
+5.1.1.5 Pause Button (GUI.P_BTN)
+
+5.1.1.6 Continue Button (GUI.CNT_BTN)
+
+5.1.1.7 Change Volume Setting Button (GUI.CVS_BTN)
+
+5.1.1.8 Music On/Off Button (GUI.MOF_BTN)
+
+5.1.1.9 Select Car Button (GUI.SC_BTN)
+
+5.1.1.10 Select Map Button (GUI.SM_BTN)
+
+5.1.1.11 Select Color Button (GUI.SCLR_BTN)
+
+5.1.1.12 Credits Button (GUI.CR_BTN)
+
+5.1.1.13 Display Score (GUI.DS_PNL)
+
+5.1.1.14 Start (GUI.STR_BTN)
+
+5.1.2 Test Cases
+
+5.2 Single Player (SP)
+
+5.2.1 Subfeatures to be tested
+
+5.2.1.1 Explore Map (SP.EXM)
+
+5.2.2 Test Cases
+
+5.3 Multi Player (MP)
+
+5.3.1 Subfeatures to be tested
+
+5.3.1.1 Explore Map (MP.EXM)
+
+5.3.2 Test Cases
+
+* 6. Detailed Test Cases
+
+6.1 GUI.STRTS_BTN.01
+
+6.2 GUI.STRTM_BTN.01
+
+6.3 GUI.TUT_BTN.01
+
+6.4 GUI.EXT_BTN.01
+
+6.5 GUI.P_BTN.01
+
+6.6 GUI.CNT_BTN.01
+
+6.7 GUI.CVS_BTN.01
+
+6.8 GUI.MOF_BTN.01
+
+6.9 GUI.SC_BTN.01
+
+6.10 GUI.SM_BTN.01
+
+6.11 GUI.SCLR_BTN.01
+
+6.12 GUI.CR_BTN.01
+
+6.13 GUI.DS_PNL.01
+
+6.14 GUI.STR_BTN.01
+
+6.15 SP.EXM.01
+
+6.16 SP.EXM.02
+
+6.17 SP.EXM.03
+
+6.18 SP.EXM.04
+
+6.19 SP.EXM.05
+
+6.20 MP.EXM.01
+
+6.21 MP.EXM.02
+
+6.22 MP.EXM.03
+
+6.23 MP.EXM.04
+
+6.24 MP.EXM.05
+
+6.25 MP.EXM.06
+
+6.26 MP.EXM.07
+
+6.27 MP.EXM.08
+
+6.28 MP.EXM.09
+
+6.29 MP.EXM.10
+
+### 1. INTRODUCTION
+
+## 1.1 VersionControl
+
+## 1.2 Overview
+
+Users of X games specified in the SRS document will test the game. Buttons, objects, and NPC’s of the game will be tested.
+1.3 Scope
+
+This document contains the test plan of the use cases, test cases, and test design features.
+
+1.4 Terminology
+
+2. FEATURES TO BE TESTED
+
+This section lists and gives a brief description of all the major features to be tested.  For each major feature, there
+will be a Test Design Specification added at the end of this document.
+
+2.1 Graphical User Interface (GUI)
+
+Graphical User Interface parts used in this project. We separated the GUI in 4 parts which are Main Menu, Options, Single
+Player Mode, and Multi Player Mode. These parts also have some common parts. GUI parts contain testing of GUI components
+such as objects, buttons, etc.
+
+2.2 Options (OPT)
+
+This part contains test cases and test plans for Options. Options contain buttons. The testing of these buttons will be
+expected from the participants. The testing of this requirement will come off later in this document.
+
+2.3 Single Player Mode (SPM)
+
+This section includes test scenarios and test plans for Single Player Mode. Single Player Mode includes objects, pause and
+resume options. Participants will test whether the buttons and physics of objects are working properly. Testing these
+requirements will occur later in this document.
+
+2.4 Multi Player Mode (MPM)
+
+This part contains test cases and test plans for Multi Player Mode. Multi Player Mode contains objects, pause and continue
+options. Participants will be testing if the buttons and physics of objects work correctly. The testing of these
+requirements will come off later in this document.
+
+3. ITEM PASS/FAIL CRITERIA
+
+3.1 Exit Criteria
+
+•	%100 of the test cases are executed
+
+•	%99.9 of the test cases passed
+
+•	All High and Medium Priority test cases passed
+
+4. REFERENCES
+
+[1] SRS_100, December 27, 2019
+
+[1] SDD_100, December 27, 2019
+
+
+5. TEST DESIGN SPECIFICATIONS
+
+5.1 Graphical User Interface (GUI)
+
+5.1.1 Subfeatures to be tested
+
+5.1.1.1 Play Single Player (GUI.STRTS_BTN)
+
+Player enters the game mode by clicking the Play Single Player button.
+
+5.1.1.2 Play Multiplayer (GUI.STRTM_BTN)
+
+Player enters the game mode by clicking the Play Multiplayer button.
+
+5.1.1.3 Tutorial (GUI.TUT_BTN)
+
+Player clicks the Tutorial button and learns about the gameplay.
+
+5.1.1.4 Exit Button (GUI.EXT_BTN)
+
+Player can close the game with selecting Exit button.
+
+5.1.1.5 Pause Button (GUI.P_BTN)
+
+If the player is in single player mode, he can stop the game with the Pause button.
+
+5.1.1.6 Continue Button (GUI.CNT_BTN)
+
+Player can continue game with selecting the Continue button.
+
+5.1.1.7 Change Volume Setting Button (GUI.CVS_BTN)
+
+Player can changes volume by selecting the Volume Setting button.
+
+5.1.1.8 Music On/Off Button (GUI.MOF_BTN)
+
+Player clicks the Music On/Off button and turns the music off and on.
+
+5.1.1.9 Select Car Button (GUI.SC_BTN)
+
+Player can chooses from different cars by clicking the Select Car button.
+
+5.1.1.10 Select Map Button (GUI.SM_BTN)
+
+Player can choose from different maps by clicking the Select Map button.
+
+5.1.1.11 Select Color Button (GUI.SCLR_BTN)
+
+Player can change the car color by clicking the Select Color button.
+
+5.1.1.12 Credits Button (GUI.CR_BTN)
+
+Player clicks the Credits button and displays Role fields in the construction of the game.
+
+5.1.1.13 Display Score (GUI.DS_PNL)
+
+Player can displays the Score button and sees the standings.
+
+5.1.1.14 Start (GUI.STR_BTN)
+
+Player clicks the Start button and the game will be start.
+
+5.1.2 Test Cases
+
+5.2 Single Player (SP)
+
+5.2.1 Subfeatures to be tested
+
+5.2.1.1 Explore Map (SP.EXM) 
+Player can explore the scene. Player can roam the map and use the weapons. 
+
+5.2.2 Test Cases
+
+5.3 Multi Player (MP) 
+5.3.1 Subfeatures to be tested
+
+5.3.1.1 Explore Map (MP.EXM)
+
+Player can explore the scene. Player can roam the map and use the weapons.
+
+6. Detailed Test Cases
+
+6.1 GUI.STRTS_BTN.01
+
+6.2 GUI.STRTM_BTN.01
+
+6.3 GUI.TUT_BTN.01
+
+6.4 GUI.EXT_BTN.01
+
+6.5 GUI.P_BTN.01
+
+6.6 GUI.CNT_BTN.01
+
+6.7 GUI.CVS_BTN.01
+
+6.8 GUI.MOF_BTN.01
+
+6.9 GUI.SC_BTN.01
+
+6.10 GUI.SM_BTN.01
+
+6.11 GUI.SCLR_BTN.01
+
+6.12 GUI.CR_BTN.01
+
+6.13 GUI.DS_PNL.01
+
+6.14 GUI.STR_BTN.01
+
+6.15 SP.EXM.01
+
+6.16 SP.EXM.02
+
+6.17 SP.EXM.03
+
+6.18 SP.EXM.04
+
+6.19 SP.EXM.05
+
+6.20 MP.EXM.01
+
+6.21 MP.EXM.02
+
+6.22 MP.EXM.03
+
+6.23 MP.EXM.04
+
+6.24 MP.EXM.05
+
+6.25 MP.EXM.06
+
+6.26 MP.EXM.07
+
+6.27 MP.EXM.08
+
+6.28 MP.EXM.09
+
+6.29 MP.EXM.10
+
