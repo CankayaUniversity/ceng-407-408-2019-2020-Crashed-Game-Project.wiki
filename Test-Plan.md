@@ -1,82 +1,82 @@
 ## Table of Contents
 
-* [1. Introduction](#introduction)
+* [1. INTRODUCTION](#introduction)
 
-   * 1.1 VersionControl
+   *  [1.1 Version Control](#versioncontrol)
 
-   * 1.2 Overview
+   * [1.2 Overview](#Overview)
 
-   * 1.3 Scope
+   * [1.3 Scope](#scope)
 
-   * 1.4 Terminology
+   * [1.4 Terminology](#terminology)
 
-* 2 FEATURES TO BE TESTED
+* [2. FEATURES TO BE TESTED](#ftbt)
 	
-   * 2.1 Graphical User Interface (GUI)
+   * [2.1 Graphical User Interface (GUI)](#gui)
 	
-   * 2.2 Options (OPT)
+   * [2.2 Options](#options)
 	
-   * 2.3 Single Player Mode (SPM)
+   * [2.3 Single Player Mode](#spm)
 
-   * 2.4 Multi Player Mode (MPM)
+   * [2.4 Multi Player Mode](#mpm)
 
-* 3 ITEM PASS/FAIL CRITERIA
+* [3 ITEM PASS/FAIL CRITERIA](#ipfc)
 
-   * 3.1 Exit Criteria
+   * [3.1 Exit Criteria](#exitcriteria)
 
-* 4 REFERENCES
+* [4 REFERENCES](#references)
 
-* 5 TEST DESIGN SPECIFICATIONS
+* [5 TEST DESIGN SPECIFICATION](#tds)
 
-   * 5.1 Graphical User Interface (GUI)
+   * [5.1 Graphical User Interface (GUI) ](#51)
 
-      * 5.1.1 Subfeatures to be tested
+      * [5.1.1 Subfeatures to be tested ](#511)
 
-      * 5.1.1.1 Play Single Player (GUI.STRTS_BTN)
+      * [5.1.1.1 Play Single Player (GUI.STRTS_BTN) ](#5111)
 
-      * 5.1.1.2 Play Multiplayer (GUI.STRTM_BTN)
+      * [2.2 Options](#options)
 
-      * 5.1.1.3 Tutorial (GUI.TUT_BTN)
+      * [2.2 Options](#options)
 
-      * 5.1.1.4 Exit Button (GUI.EXT_BTN)
+      * [2.2 Options](#options)
 
-      * 5.1.1.5 Pause Button (GUI.P_BTN)
+      * [2.2 Options](#options)
 
-      * 5.1.1.6 Continue Button (GUI.CNT_BTN)
+      * [2.2 Options](#options)
 
-      * 5.1.1.7 Change Volume Setting Button (GUI.CVS_BTN)
+      * [2.2 Options](#options)
 
-      * 5.1.1.8 Music On/Off Button (GUI.MOF_BTN)
+      * [2.2 Options](#options)
 
-      * 5.1.1.9 Select Car Button (GUI.SC_BTN)
+      * [2.2 Options](#options)
 
-      * 5.1.1.10 Select Map Button (GUI.SM_BTN)
+      * [2.2 Options](#options)
 
-      * 5.1.1.11 Select Color Button (GUI.SCLR_BTN)
+      * [2.2 Options](#options)
 
-      * 5.1.1.12 Credits Button (GUI.CR_BTN)
+      * [2.2 Options](#options)
 
-      * 5.1.1.13 Display Score (GUI.DS_PNL)
+      * [2.2 Options](#options)
 
-      * 5.1.1.14 Start (GUI.STR_BTN)
+      * [2.2 Options](#options)
 
-      * 5.1.2 Test Cases
+      * [2.2 Options](#options)
 
-   * 5.2 Single Player (SP)
+   * [2.2 Options](#options)
 
-      * 5.2.1 Subfeatures to be tested
+      * [2.2 Options](#options)
 
-      * 5.2.1.1 Explore Map (SP.EXM)
+      * [2.2 Options](#options)
 
-      * 5.2.2 Test Cases
+      * [2.2 Options](#options)
 
-     5.3 Multi Player (MP)
+     [2.2 Options](#options)
 
-      * 5.3.1 Subfeatures to be tested
+      * [2.2 Options](#options)
 
-      * 5.3.1.1 Explore Map (MP.EXM)
+      * [2.2 Options](#options)
 
-      * 5.3.2 Test Cases
+      * [2.2 Options](#options)
 
 * 6 Detailed Test Cases
 
@@ -142,25 +142,38 @@
 
 # 1. INTRODUCTION
 
+<a name="versioncontrol"/>
+
 ## 1.1 VersionControl
 
 ![version control](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/blob/master/img/1.1.png)
 
+<a name="Overview"/>
+
 ## 1.2 Overview
 
 Users of X games specified in the SRS document will test the game. Buttons, objects, and NPC’s of the game will be tested.
+
+<a name="scope"/>
+
 ## 1.3 Scope
 
 This document contains the test plan of the use cases, test cases, and test design features.
+
+<a name="terminology"/>
 
 ## 1.4 Terminology
 
 ![terminology](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/blob/master/img/1.4.png)
 
+<a name="ftbt"/>
+
 # 2. FEATURES TO BE TESTED
 
 This section lists and gives a brief description of all the major features to be tested.  For each major feature, there
 will be a Test Design Specification added at the end of this document.
+
+<a name="gui"/>
 
 ## 2.1 Graphical User Interface (GUI)
 
