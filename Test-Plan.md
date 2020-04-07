@@ -146,7 +146,7 @@
 
 ## 1.1 VersionControl
 
-![version control](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/blob/master/img/1.1.png)
+![1 1](https://user-images.githubusercontent.com/48405726/78671640-37139f00-78e8-11ea-9aed-fab4e5867bfe.png)
 
 <a name="Overview"/>
 
@@ -164,7 +164,7 @@ This document contains the test plan of the use cases, test cases, and test desi
 
 ## 1.4 Terminology
 
-![terminology](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/blob/master/img/1.4.png)
+![1 4](https://user-images.githubusercontent.com/48405726/78671673-41ce3400-78e8-11ea-88e6-0a71f6efc842.png)
 
 <a name="ftbt"/>
 
@@ -326,11 +326,11 @@ Player clicks the Start button and the game will be start.
 
 5.1.2 Test Cases
 
-![test cases](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/blob/master/img/5.1.2.png)
+![5 1 2](https://user-images.githubusercontent.com/48405726/78672049-c751e400-78e8-11ea-8ed6-efd739bcc381.png)
 
-![test cases 2](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/blob/master/img/5.1.2(2).png)
+![5 1 2(2)](https://user-images.githubusercontent.com/48405726/78672101-d9338700-78e8-11ea-9268-22c87bf625d8.png)
 
-![test cases 3](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/blob/master/img/5.1.2(3).png)
+![5 1 2(3)](https://user-images.githubusercontent.com/48405726/78672124-e18bc200-78e8-11ea-9c6e-4c9e5b5ab6bb.png)
 
 <a name="52"/>
 
@@ -349,7 +349,7 @@ Player can explore the scene. Player can roam the map and use the weapons.
 
 ### 5.2.2 Test Cases
 
-![test cases](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/blob/master/img/5.2.2.png)
+![5 2 2](https://user-images.githubusercontent.com/48405726/78672416-47784980-78e9-11ea-84f5-db915c35b58f.png)
 
 <a name="53"/>
 
@@ -369,7 +369,7 @@ Player can explore the scene. Player can roam the map and use the weapons.
 
 ### 5.3.2 Test Cases
 
-![test cases](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/blob/master/img/5.3.2.png)
+![5 3 2](https://user-images.githubusercontent.com/48405726/78672448-5232de80-78e9-11ea-9557-b4843a081809.png)
 
 <a name="6"/>
 
@@ -379,172 +379,172 @@ Player can explore the scene. Player can roam the map and use the weapons.
 
 ## 6.1 GUI.STRTS_BTN.01
 
-![detail](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/blob/master/img/6.1.png)
+![6 1](https://user-images.githubusercontent.com/48405726/78672462-58c15600-78e9-11ea-8b0d-e8693f7b19ad.png)
 
 <a name="62"/>
 
 ## 6.2 GUI.STRTM_BTN.01
 
-![detail](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/blob/master/img/6.2.png)
+![6 2](https://user-images.githubusercontent.com/48405726/78672487-6080fa80-78e9-11ea-97d3-4ba3c6119a34.png)
 
 <a name="63"/>
 
 ## 6.3 GUI.TUT_BTN.01
 
-![detail](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/blob/master/img/6.3.png)
+![6 3](https://user-images.githubusercontent.com/48405726/78672503-6676db80-78e9-11ea-91f9-7dc69784fe1a.png)
 
 <a name="64"/>
 
 ## 6.4 GUI.EXT_BTN.01
 
-![detail](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/blob/master/img/6.4.png)
+![6 4](https://user-images.githubusercontent.com/48405726/78672526-6e368000-78e9-11ea-85b0-f084f18e7155.png)
 
 <a name="65"/>
 
 ## 6.5 GUI.P_BTN.01
 
-![detail](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/blob/master/img/6.5.png)
+![6 5](https://user-images.githubusercontent.com/48405726/78672543-742c6100-78e9-11ea-97d9-dcfdbf003590.png)
 
 <a name="66"/>
 
 ## 6.6 GUI.CNT_BTN.01
 
-![detail](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/blob/master/img/6.6.png)
+![6 6](https://user-images.githubusercontent.com/48405726/78672555-7a224200-78e9-11ea-8e13-ced5320aa83d.png)
 
 <a name="67"/>
 
 ## 6.7 GUI.CVS_BTN.01
 
-![detail](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/blob/master/img/6.7.png)
+![6 7](https://user-images.githubusercontent.com/48405726/78672566-7ee6f600-78e9-11ea-9b6c-8c6a9e9cbb18.png)
 
 <a name="68"/>
 
 ## 6.8 GUI.MOF_BTN.01
 
-![detail](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/blob/master/img/6.8.png)
+![6 8](https://user-images.githubusercontent.com/48405726/78672575-85756d80-78e9-11ea-968b-05210a232f38.png)
 
 <a name="69"/>
 
 ## 6.9 GUI.SC_BTN.01
 
-![detail](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/blob/master/img/6.9.png)
+![6 9](https://user-images.githubusercontent.com/48405726/78672592-8ad2b800-78e9-11ea-8148-9b3dc9b0e004.png)
 
 <a name="610"/>
 
 ## 6.10 GUI.SM_BTN.01
 
-![detail](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/blob/master/img/6.10.png)
+![6 10](https://user-images.githubusercontent.com/48405726/78672604-90c89900-78e9-11ea-9ae1-038a0b409ae3.png)
 
 <a name="611"/>
 
 ## 6.11 GUI.SCLR_BTN.01
 
-![detail](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/blob/master/img/6.11.png)
+![6 11](https://user-images.githubusercontent.com/48405726/78672618-958d4d00-78e9-11ea-8eea-ce50b3567d0e.png)
 
 <a name="612"/>
 
 ## 6.12 GUI.CR_BTN.01
 
-![detail](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/blob/master/img/6.12.png)
+![6 12](https://user-images.githubusercontent.com/48405726/78672638-9c1bc480-78e9-11ea-8c2c-e3d848fc4138.png)
 
 <a name="613"/>
 
 ## 6.13 GUI.DS_PNL.01
 
-![detail](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/blob/master/img/6.13.png)
+![6 13](https://user-images.githubusercontent.com/48405726/78672661-a1790f00-78e9-11ea-90b7-152d54c28677.png)
 
 <a name="614"/>
 
 ## 6.14 GUI.STR_BTN.01
 
-![detail](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/blob/master/img/6.14.png)
+![6 14](https://user-images.githubusercontent.com/48405726/78672681-a63dc300-78e9-11ea-873a-ba517a8caf7b.png)
 
 <a name="615"/>
 
 ## 6.15 SP.EXM.01
 
-![detail](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/blob/master/img/6.15.png)
+![6 15](https://user-images.githubusercontent.com/48405726/78672691-ab9b0d80-78e9-11ea-963d-e0b3a5e8971e.png)
 
 <a name="616"/>
 
 ## 6.16 SP.EXM.02
 
-![detail](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/blob/master/img/6.16.png)
+![6 16](https://user-images.githubusercontent.com/48405726/78672706-b05fc180-78e9-11ea-85f7-0354ecb0e2f7.png)
 
 <a name="617"/>
 
 ## 6.17 SP.EXM.03
 
-![detail](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/blob/master/img/6.17.png)
+![6 17](https://user-images.githubusercontent.com/48405726/78672722-b6ee3900-78e9-11ea-9fb5-703deba4e667.png)
 
 <a name="618"/>
 
 ## 6.18 SP.EXM.04
 
-![detail](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/blob/master/img/6.18.png)
+![6 18](https://user-images.githubusercontent.com/48405726/78672766-c3729180-78e9-11ea-9737-9af9af74984c.png)
 
 <a name="619"/>
 
 ## 6.19 SP.EXM.05
 
-![detail](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/blob/master/img/6.19.png)
+![6 19](https://user-images.githubusercontent.com/48405726/78672794-cbcacc80-78e9-11ea-8c8c-06edc839098c.png)
 
 <a name="620"/>
 
 ## 6.20 MP.EXM.01
 
-![detail](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/blob/master/img/6.20.png)
+![6 20](https://user-images.githubusercontent.com/48405726/78672810-d2594400-78e9-11ea-990a-1ad7d7a02182.png)
 
 <a name="621"/>
 
 ## 6.21 MP.EXM.02
 
-![detail](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/blob/master/img/6.21.png)
+![6 21](https://user-images.githubusercontent.com/48405726/78672818-d71df800-78e9-11ea-87bc-e776d0bddddd.png)
 
 <a name="622"/>
 
 ## 6.22 MP.EXM.03
 
-![detail](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/blob/master/img/6.22.png)
+![6 22](https://user-images.githubusercontent.com/48405726/78672824-dbe2ac00-78e9-11ea-8747-0477321388a5.png)
 
 <a name="623"/>
 
 ## 6.23 MP.EXM.04
 
-![detail](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/blob/master/img/6.23.png)
+![6 23](https://user-images.githubusercontent.com/48405726/78672852-e43ae700-78e9-11ea-8925-35e24136b6ff.png)
 
 <a name="624"/>
 
 ## 6.24 MP.EXM.05
 
-![detail](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/blob/master/img/6.24.png)
+![6 24](https://user-images.githubusercontent.com/48405726/78672876-eef57c00-78e9-11ea-88e7-9acd9ca8ec1a.png)
 
 <a name="625"/>
 
 ## 6.25 MP.EXM.06
 
-![detail](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/blob/master/img/6.25.png)
+![6 25](https://user-images.githubusercontent.com/48405726/78672892-f6b52080-78e9-11ea-9abc-1593ba4b2714.png)
 
 <a name="626"/>
 
 ## 6.26 MP.EXM.07
 
-![detail](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/blob/master/img/6.26.png)
+![6 26](https://user-images.githubusercontent.com/48405726/78672902-fae13e00-78e9-11ea-80fa-95a7e6b81934.png)
 
 <a name="627"/>
 
 ## 6.27 MP.EXM.08
 
-![detail](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/blob/master/img/6.27.png)
+![6 27](https://user-images.githubusercontent.com/48405726/78672910-003e8880-78ea-11ea-9e2b-664ad245fbf1.png)
 
 <a name="628"/>
 
 ## 6.28 MP.EXM.09
 
-![detail](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/blob/master/img/6.28.png)
+![6 28](https://user-images.githubusercontent.com/48405726/78672940-0d5b7780-78ea-11ea-8df1-8b490a2f37f1.png)
 
 <a name="629"/>
 
 ## 6.29 MP.EXM.10
 
-![detail](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/blob/master/img/6.29.png)
+![6 29](https://user-images.githubusercontent.com/48405726/78672957-12b8c200-78ea-11ea-9916-62d805eb13ae.png)
