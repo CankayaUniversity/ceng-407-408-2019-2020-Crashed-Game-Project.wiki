@@ -26,6 +26,10 @@ http://www.crashedgame.site
 [Software Design Document](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/files/4009751/SDD.pdf)
 
 [Power Point Presentation](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/files/4049940/SUNUM_FINAL.pptx)
+
+[Test Plan]
+https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/wiki/Test-Plan
+
 ***
 
 <h3>Advisor</h3>
