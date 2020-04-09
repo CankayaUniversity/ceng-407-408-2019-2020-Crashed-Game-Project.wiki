@@ -27,7 +27,7 @@ http://www.crashedgame.site
 
 [Power Point Presentation](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/files/4049940/SUNUM_FINAL.pptx)
 
-[Test Plan]
+[Test Plan](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/files/4457786/Test.Plan.pdf)
 
 ***
 
