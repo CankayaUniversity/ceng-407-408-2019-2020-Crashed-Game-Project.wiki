@@ -8,7 +8,7 @@ You can access the project work plan from the following link;
 
 # Updated Project Work Plan
 
-![Screenshot_13](https://user-images.githubusercontent.com/48405726/80277384-2ee49d80-86f7-11ea-8d1f-3dc3738c4391.png)
+![Screenshot_12](https://user-images.githubusercontent.com/48405726/80277508-0a3cf580-86f8-11ea-8a64-e906fcac90b6.png)
 
 ![asd](https://user-images.githubusercontent.com/36234545/67634388-29370800-f8cc-11e9-85e8-7d375b9a4b11.png)
 
