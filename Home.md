@@ -17,7 +17,7 @@ http://www.crashedgame.site
 ### Project Document Files<br>
 [Project Report of the Crashed™ Game Project](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/files/4018813/407_REPORT_FINAL.pdf)
 
-[Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/files/4002713/Project.pdf)
+[Project Work Plan]([projectworkplan.pdf](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/files/4673564/x.pdf))
 
 [Litareture Review](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/files/4003350/Literature.Review.FINAL.pdf)
 
