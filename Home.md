@@ -29,6 +29,10 @@ http://www.crashedgame.site
 
 [Test Plan](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/files/4457786/Test.Plan.pdf)
 
+[Project Report](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/files/4697914/Project.Report.pdf)
+
+[Project Poster](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Crashed-Game-Project/files/4697918/Project.Poster.pptx)
+
 ***
 
 <h3>Advisor</h3>
