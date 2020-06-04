@@ -551,5 +551,9 @@ Player can explore the scene. Player can roam the map and use the weapons.
 
 ![6 29](https://user-images.githubusercontent.com/48405726/78672957-12b8c200-78ea-11ea-9916-62d805eb13ae.png)
 
-# 7. EXIT CRITERIA (EC)
+# 7. EXIT CRITERIA 
 We have executed all test cases and all of them passed. Exit criteria is met.
+
+## 7.1 Known Problems
+
+## 7.2 Conclusion
