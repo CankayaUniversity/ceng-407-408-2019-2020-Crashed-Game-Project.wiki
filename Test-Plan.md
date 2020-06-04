@@ -138,6 +138,8 @@
 
    * [6.29 MP.EXM.10 ](#629)
 
+* [7. Exit Criteria](#7)
+
 <a name="introduction"/>
 
 # 1. INTRODUCTION
@@ -548,3 +550,6 @@ Player can explore the scene. Player can roam the map and use the weapons.
 ## 6.29 MP.EXM.10
 
 ![6 29](https://user-images.githubusercontent.com/48405726/78672957-12b8c200-78ea-11ea-9916-62d805eb13ae.png)
+
+# 7. EXIT CRITERIA (EC)
+We have executed all test cases and all of them passed. Exit criteria is met.
