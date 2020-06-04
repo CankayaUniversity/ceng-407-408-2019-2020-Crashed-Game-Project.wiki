@@ -138,11 +138,10 @@
 
    * [6.29 MP.EXM.10 ](#629)
 
-* [7. Exit Criteria](#7)
 
-   * [7.1 Known Problems ](#71)
+* [7. Summary of Test Results](#7)
 
-   * [7.2 Conclusion ](#72)
+All cases executed and passed. Also, 20 of high, 5 of medium and 4 of low priority test cases are passed.
 
 <a name="introduction"/>
 
@@ -557,18 +556,12 @@ Player can explore the scene. Player can roam the map and use the weapons.
 
 <a name="7"/>
 
-# 7. EXIT CRITERIA 
+# 7. Summary of Test Results
 
-We have executed all test cases and all of them passed. Exit criteria is met.
 
-<a name="71"/>
+![result](https://user-images.githubusercontent.com/56311970/83790990-b4b61a00-a6a1-11ea-827c-6c56f0e458af.png)
 
-## 7.1 Known Problems
+All cases executed and passed. Also, 20 of high, 5 of medium and 4 of low priority test cases are passed.
 
-In car selection screen, we would encounter some problems when changing car color. 
 
-<a name="72"/>
 
-## 7.2 Conclusion
-
-Except some little bugs, project is ready to use.
