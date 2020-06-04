@@ -140,6 +140,10 @@
 
 * [7. Exit Criteria](#7)
 
+   * [7.1 Known Problems ](#71)
+
+   * [7.2 Conclusion ](#72)
+
 <a name="introduction"/>
 
 # 1. INTRODUCTION
@@ -555,5 +559,6 @@ Player can explore the scene. Player can roam the map and use the weapons.
 We have executed all test cases and all of them passed. Exit criteria is met.
 
 ## 7.1 Known Problems
-
+In car selection screen, we would encounter some problems when changing car color. 
 ## 7.2 Conclusion
+Except some little bugs, project is ready to use.
