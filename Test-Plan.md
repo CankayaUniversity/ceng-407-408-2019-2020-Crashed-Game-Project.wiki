@@ -562,10 +562,13 @@ Player can explore the scene. Player can roam the map and use the weapons.
 We have executed all test cases and all of them passed. Exit criteria is met.
 
 <a name="71"/>
+
 ## 7.1 Known Problems
 
 In car selection screen, we would encounter some problems when changing car color. 
 
 <a name="72"/>
+
 ## 7.2 Conclusion
+
 Except some little bugs, project is ready to use.
